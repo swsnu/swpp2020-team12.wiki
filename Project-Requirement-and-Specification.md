@@ -67,11 +67,6 @@ When user click ‘stop’ button redirected to statistics and analysis page.
 When redirects to statistics and analysis page, study time and concentration gauge are updated to database.
 
 
-word definition
-
-concentration : % of concentration during last 10 min. 
-study time: today’s study time, total webacam-on time - times not concentrate on. 
-study room: 
 
 feature: group study. 
 
