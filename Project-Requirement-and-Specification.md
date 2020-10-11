@@ -15,6 +15,57 @@ word definition
 concentration : % of concentration during last 10 min.
 study time: today’s study time, total webacam-on time - times not concentrate on.
 study room: 
+* Feature: Login 
+* Actors: Users who want to use the ‘Caffeine camera’ service
+* Preconditions: user must be signed up before.
+* Scenarios:
+  1. user enter website and find him/herself in the login page
+  2. user fill in their id and password and click login button.
+  3. If id and password are valid redirected to home page.
+  4. If id or password are not valid alert user that login is not valid.
+
+
+* Feature: Sign Up
+* Actors: User who wants to use the Caffeine camera’ service but has not yet signed up.
+* Preconditions: The user is not registered yet and is in login page.
+* Triggers: User clicks 'Sign Up' in the menu bar.
+* Scenarios:
+  1.User find him/herself in the sign up page.
+  2.User fill id, name(nickname), status message, password and identical confirm password.
+  3.User click sign up 
+* Exceptions: The user does not fill information or fills unacceptable information.
+* Acceptance tests: The user, who has not filled password and filled unacceptable e-mail address, tries to sign up.
+
+
+* Feature: study alone and monitor studying
+* Actors: User who want to monitor him/herself
+* Preconditions: user must be logged in and have webcam.
+* Triggers: user clicks ‘study’ button at home
+* Scenarios:
+  1.user choose study alone mode
+  2.System switch to monitoring mode
+  3.Every 3 seconds system take snapshot with webcam
+  4.System determine user’s concentration by analyzing snapshot and cookies based on three criteria
+    A.Drowsiness
+    B.Absent
+    C.Distracted
+  5.User’s concentration gauge is updated with system’s inferred not concentrated / concentrated ratio.
+  6.User can monitor his/her concentration gauge by bar and study times at the bottom.
+  7.When user absent more than 30 minutes or click ‘stop’ button redirected to statistics and analysis page.
+* Acceptance Test:
+When the user hit start button then ask user to decide mode.
+when the user chooses study alone mode. Then system transits to monitoring mode
+Given monitoring mode system automatically fetch snapshot and cookies at set intervals.
+Given snapshot and cookies system infer user’s concentration.
+When user is absent, then system infer properly with given snapshot
+When user is drowsy, then system infer properly with given snapshot
+When user is searching or watching things is not related to topic, then system infer properly with given cookies.
+When user is distracted, then system infer properly with given snapshot
+Given system inference data, Study time and concentration gauge at the bottom updated.
+When user absent for 30 minutes then redirected to statistics and analysis page.
+When user click ‘stop’ button redirected to statistics and analysis page.
+When redirects to statistics and analysis page, study time and concentration gauge are updated to database.
+
 
 feature: group study
 
