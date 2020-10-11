@@ -161,6 +161,24 @@ Given user is at change-password-pop-up.
 When user enters new password and click confirm
 Then user’s password is changed.
 
+*Feature: Statistics and Analysis
+*Actors: Users who want to analysis their study patterns
+*Preconditions: The user must use the monitoring service at least once
+*Triggers: The user clicks ‘Statistics and Analysis’ button in the homepage
+*Scenarios: 
+  1.The user can see his/her study pattern and study history by daily and weekly statics.
+  2.Daily and weekly total time, study time, wasted time and pie charts with statistics on each subject are shown at the left.
+  3.The user can see intuitively how much he/she has studied at this month with the green colors on the calendar shown at the right.
+  4.The more the user study, the darker the green colors on the calendar.
+  5.The user can click on a specific day on the calendar to see the data of the day
+*Acceptance Test:
+  1.When the user hits the arrow button, the study history of the day should be shown.
+  2.When the user hits the home button, he finds himself in the homepage.
+  3.Given daily and weekly data, statics on each day and each week should be shown properly.
+  4.Given data on each subject, daily and weekly pie charts should be shown properly.
+  5.When the user clicks on a specific day on the calendar, the statics at the left side should be updated with the data.
+  6.Given daily data, the background green color of each day in the calendar should change according to the data.
+
 
 
 
