@@ -195,7 +195,10 @@
 Actors : Every user
 Preconditions : the user must be a registered user and logged in.
 Triggers: the user clicks 'Timetable' in the menu bar.  
-Scenarios: The page shows your schedule in the timetable. You can add new schedules. If you click each schedule, detailed description shows up at the right section.  
+Scenarios: 
+  1. The page shows your schedule in the timetable. 
+  2. You can add new schedules. 
+  3. If you click each schedule, detailed description shows up at the right section.  
 Exceptions: the user has no schedule.  
 Acceptance tests: 
   1. Given the user is in homepage
