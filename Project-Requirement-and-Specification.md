@@ -26,7 +26,7 @@ study room:
 
 
 * Feature: Sign Up
-* Actors: User who wants to use the Caffeine camera’ service but has not yet signed up.
+* Actors: User who wants to use the Caffeine camera service but has not yet signed up.
 * Preconditions: The user is not registered yet and is in login page.
 * Triggers: User clicks 'Sign Up' in the menu bar.
 * Scenarios:
@@ -34,7 +34,10 @@ study room:
   2.User fill id, name(nickname), status message, password and identical confirm password.
   3.User click sign up 
 * Exceptions: The user does not fill information or fills unacceptable information.
-* Acceptance tests: The user, who has not filled password and filled unacceptable e-mail address, tries to sign up.
+* Acceptance tests: 
+- Given the user has not filled password yet, 
+- When the user clicks Sign Up,
+- Then the user should see an alert "You must fill the password field."
 
 
 * Feature: study alone and monitor studying
@@ -208,18 +211,6 @@ Acceptance tests:
 - Then the user should see an empty Timetable page.
 
 
-
-Sign Up
-
-Actors : Non-registered person
-Preconditions : The user must NOT be a registered user and NOT logged in.
-Triggers: User clicks 'Sign Up' in the menu bar.
-Scenarios: User fills all information then clicks Sign Up.
-Exceptions: The user does not fill information or fills unacceptable information.
-Acceptance tests: 
-- Given the user has not filled password yet, 
-- When the user clicks Sign Up,
-- Then the user should see an alert "You must fill the password field."
 
 
 ### User Interface Requirements
