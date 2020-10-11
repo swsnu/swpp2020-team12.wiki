@@ -67,11 +67,17 @@ When user click ‘stop’ button redirected to statistics and analysis page.
 When redirects to statistics and analysis page, study time and concentration gauge are updated to database.
 
 
-feature: group study
+word definition
 
-Actors: users who want to study with groups
-precondition: user have group joined in
-Trigger: click ‘study with me’ at homepage or group page
+concentration : % of concentration during last 10 min. 
+study time: today’s study time, total webacam-on time - times not concentrate on. 
+study room: 
+
+feature: group study. 
+
+Actors: users who want to study with groups. 
+precondition: user have group joined in and have webcam. 
+Trigger: click ‘study with me’ at homepage or group page. 
 Scenario: 
 1. user selects which group to study with
 2. user selects which subject to study
@@ -79,8 +85,6 @@ Scenario:
 4. user can see other member’s webcam & status(studying, distacted) & their concentration gauge, that is synchronously ordered by concentration gauge.
 5. user can send chat messages to others.
 7. user can change subject or exit the study room
-
-Exception..??
 
 Acceptance test: 
 
@@ -101,7 +105,7 @@ feature: manage groups.
 
 Actors: users who want to manage their groups
 predictions: user is logged in
-trigger: click ‘groups’ at homepage
+trigger: click ‘groups’ in homepage
 Scenario:
 1. user checks the groups they are in.
 2. user joins existing group. If the group is private group, user should enter password. if the group is public group, user can just join the group.
@@ -117,10 +121,10 @@ Acceptance test:
 
 Given user is in the homepage
 When user click groups at homepage
-Then user find himself at groups page.
+Then user finds himself at group page.
 Then user can see each group’s average study time, the number of members, and announcement.
 
-Given the user is in the groups page.
+Given the user is in the group page.
 When the user clicks group name, which they already joined in,
 Then user can see group members and each member’s study time & status message
 When the user enters keyword and clicks search button,
@@ -135,6 +139,33 @@ Given user is at the add pop-up.
 When the user fill up the form, that is, group name, announcement, private or public, and password when private.
 When the user click confirm button
 Then new group is added to groups page.
+
+Feature: My page
+actors: users who want to change their personal information
+precondition: user is logged in
+trigger: click ‘mypage’ at homepage
+scenario:
+1. user checks their information, including ID, name, status message.
+2. user can change their password and status message.
+
+exception: password should not be null.
+
+Acceptance test
+Given user is in the homepage
+When user clicks mypage
+Then user finds himself at mypage.
+Then user can see his ID, name, and status message.
+
+Given user is in mypage.
+When user edits short message and clicks status message change button
+Then status message is editted.
+When user clicks password change button
+Then the change-password-pop-up will appear.
+
+Given user is at change-password-pop-up.
+When user enters new password and click confirm
+Then user’s password is changed.
+
 
 
 
