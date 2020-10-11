@@ -180,7 +180,46 @@ Then user’s password is changed.
   6.Given daily data, the background green color of each day in the calendar should change according to the data.
 
 
+Ranking
 
+Actors : Every user
+Preconditions : The user must be a registered user and logged in.
+Triggers: User clicks 'Ranking' in the menu bar.
+Scenarios: The page shows three categories: [All], [Group], [Hall of Fame]. [All] shows all user's study time ranking, [Group] shows ranking inside a specific group (which you can select), and [Hall of Fame] shows the best user.
+Exceptions: The user has no group entered in.
+Acceptance tests: 
+- Given the user has not entered in any group yet, 
+- When the user clicks Ranking in the menu bar,
+- Then the user should see Ranking page.
+
+
+
+
+Timetable
+
+Actors : Every user
+Preconditions : The user must be a registered user and logged in.
+Triggers: User clicks 'Timetable' in the menu bar.
+Scenarios: The page shows your schedule in the timetable. You can add new schedules. If you click each schedule, detailed description shows up at the right section.
+Exceptions: The user has no schedule.
+Acceptance tests: 
+- Given the user does not have any schedule yet, 
+- When the user clicks Timetable in the menu bar,
+- Then the user should see an empty Timetable page.
+
+
+
+Sign Up
+
+Actors : Non-registered person
+Preconditions : The user must NOT be a registered user and NOT logged in.
+Triggers: User clicks 'Sign Up' in the menu bar.
+Scenarios: User fills all information then clicks Sign Up.
+Exceptions: The user does not fill information or fills unacceptable information.
+Acceptance tests: 
+- Given the user has not filled password yet, 
+- When the user clicks Sign Up,
+- Then the user should see an alert "You must fill the password field."
 
 
 ### User Interface Requirements
