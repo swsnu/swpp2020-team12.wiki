@@ -192,15 +192,15 @@
 
 
 ##### Timetable
-Actors : Every user
-Preconditions : the user must be a registered user and logged in.
-Triggers: the user clicks 'Timetable' in the menu bar.  
-Scenarios: 
+* Actors : Every user
+* Preconditions : the user must be a registered user and logged in.
+* Triggers: the user clicks 'Timetable' in the menu bar.  
+* Scenarios: 
   1. The page shows your schedule in the timetable. 
   2. You can add new schedules. 
   3. If you click each schedule, detailed description shows up at the right section.  
-Exceptions: the user has no schedule.  
-Acceptance tests: 
+* Exceptions: the user has no schedule.  
+* Acceptance tests: 
   1. Given the user is in homepage
   2. When the user clicks Timetable in the menu bar,
   3. Then the user is redirected to the timetable page, and can see the timetable and list of subjects
@@ -220,7 +220,6 @@ Acceptance tests:
 
 
 ### the user Interface Requirements
-
 
 
 
