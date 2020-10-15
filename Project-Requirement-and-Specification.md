@@ -221,5 +221,5 @@
 
 ### the user Interface Requirements
 
-![](https://github.com/junhyekh/test/blob/main/draft.pdf)
+![](https://github.com/junhyekh/test/blob/main/draft-1.png)
 
