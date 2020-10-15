@@ -6,14 +6,7 @@
 
 ### Project Abstract
 
-  People always want to improve their concentration while studying. Study planners and time loggers are used to increase their productivity, but these services do not directly tell us whether users really focus on their to-dos or, just procrastinate. Moreover, in the era of COVID-19, instructors and students are worried that they will lose productivity when conducting online lectures. Our web service “Caffeine Camera” is to manage the concentration-time and study habits by monitoring and analyzing their images on a webcam. In addition, We are going to add other features, such as a ranking system and group study to motivate their productivity.
-
-, our studying  many services have come to help 
-코로나 시대에는 많은 업무나 수업들이 오프라인이 아니라 온라인으로 이루어진다. - 카메라를 사용해서. lots of works of a company or 
-
- In the era of COVID-19, many tasks and classes are done online, and they use web-cam to connect with the others
-
- Caffeine camera is a webcam-based service that stimulates the user like caffeine in coffee. This service helps the user to improve their concentration while studying and achieve one’s goal with three categories. Monitor: Log how many hours you study a day while monitoring the quality of studying with three criteria – drowsiness, absent, distracted. Analyze: statistics service shows the user’s own daily/weekly/categorical study routine. Motivate: The ranking chart allows users to compare their own results with whole other users and group members. Mange Group and Study with your group members. Our group study room service provides the place for users to compete for concentration gauge with group members in real-time. Users can stimulate themselves through the real-time reflection of rankings.
+  In the era of COVID-19, many tasks and classes are done online, and they use web-cams to connect with others. However, in this circumstance, maintaining their efficiency is hard due to many constraints. Caffeine camera is a webcam-based service that satisfies users’ desire to improve efficiency. This service helps users to improve their concentration while studying and to achieve their goal with three categories: Monitor, Analyze and Motivate. First, ‘Monitor’ logs how much time you study within a day while detecting the quality of studying with machine learning features. Our pre-trained machine learning automatically measures your concentration by analyzing snapshots and cookies with three criteria – drowsiness, absent, distracted. Second, ‘Analyze’ is a statistics service that shows the user's own daily/weekly/categorical study routine including total study hours, waste-concentration ratio and study history. Last, ‘Motivate’ gives users two ways to stimulate their motivation. The ranking chart allows users to compare their own results with the whole other users and groups’ members. Also, it allows users to study together with group members by group-study service, which provides the place for users to compete for concentration gauge with group members in real-time. Users can fully dive into their tasks through the real-time reflection of rankings.
 
 ### Customer
 
