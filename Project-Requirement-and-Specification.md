@@ -1,46 +1,59 @@
+
+
 # Team 12 - Project Requirement and Specification
 ## Caffeine Camera: 김대은, 김종호, 김진환, 한준혁
 ### Document revision history
 
 ### Project Abstract
 
+  People always want to improve their concentration while studying. Study planners and time loggers are used to increase their productivity, but these services do not directly tell us whether users really focus on their to-dos or, just procrastinate. Moreover, in the era of COVID-19, instructors and students are worried that they will lose productivity when conducting online lectures. Our web service “Caffeine Camera” is to manage the concentration-time and study habits by monitoring and analyzing their images on a webcam. In addition, We are going to add other features, such as a ranking system and group study to motivate their productivity.
+
+, our studying  many services have come to help 
+코로나 시대에는 많은 업무나 수업들이 오프라인이 아니라 온라인으로 이루어진다. - 카메라를 사용해서. lots of works of a company or 
+
+ In the era of COVID-19, many tasks and classes are done online, and they use web-cam to connect with the others
+
+ Caffeine camera is a webcam-based service that stimulates the user like caffeine in coffee. This service helps the user to improve their concentration while studying and achieve one’s goal with three categories. Monitor: Log how many hours you study a day while monitoring the quality of studying with three criteria – drowsiness, absent, distracted. Analyze: statistics service shows the user’s own daily/weekly/categorical study routine. Motivate: The ranking chart allows users to compare their own results with whole other users and group members. Mange Group and Study with your group members. Our group study room service provides the place for users to compete for concentration gauge with group members in real-time. Users can stimulate themselves through the real-time reflection of rankings.
+
 ### Customer
+
+  In general, people who want to measure their ‘real’ focusing time. They can find how much time they have been concentrated, dozed-off, or distracted. To be more specific, customers who belong to an organization such as school, academy, or any kind of group study. For them, we provide a time schedule to manage their works, tools to manage groups they belong to. Moreover, if they want to study together, they just open the web-cam and can find group members.
 
 ### Competitive Landscape
 
-### User Stories
+  There are many services to help with studying. For instance, ‘Todait’ is an application for you to concentrate more on studying. This app consists of features like a study time logger, statistical tables. However, this app lacks a ranking system, so users are not motivated enough to study. Another application for studying is ‘열정을 품은 타이머’, which is ranked #2 in the App Store Education category. This app provides a ‘Cam Study’ feature, in which users can record their studying status, but this feature cannot notice whether the user is really concentrating on their subjects. So, our team has come up with a powerful study motivational service, which is named ‘Caffeine Coffee’. This service provides an innovative ‘Concentration gauge’ feature based on machine-learning. With this feature, our service can notice how well he/she is concentrating on, storing, and analyzing their studying patterns, which means the user could review his/her data and be motivated effectively.
 
 #### Word Definition
 
 - Concentration : % of concentration during the last 10 min
 - Study time: Today’s study time, total webcam-on time -minus- times not concentrated on
 
+
+### User Stories
+
+
 #### Features
 
 ##### Login 
-* Actors: the users who want to use the ‘Caffeine camera’ service
+* Actors: Users who want to use the ‘Caffeine Camera’ service
 * Preconditions: the user must be signed up before.
 * Scenarios:
   1. The user enters the website and finds him/herself in the login page.  
-  2. The user fills in their id and password and clicks the login button.   
-  3. If id and password are valid, the user is redirected to the home page.  
-  4. If id or password are not valid, the user is alerted that login is not valid. 
+  2. The user fills in their id and password and clicks the ‘login’ button.   
+  3. If id and password is valid, the user is redirected to the home page.  
+  4. If id or password is not valid, the user is alerted that login is not valid. 
 
 
 ##### Sign Up  
 * Actors: The user who wants to use the Caffeine camera service but has not yet signed up.
 * Preconditions: The user is not registered yet and is in the login page.  
-* Triggers: The user clicks 'Sign Up' button in the menu bar.  
+* Triggers: The user clicks the 'Sign Up' button in the menu bar.  
 * Scenarios:  
-  1. The user finds him/herself in the sign up page.  
+  1. The user finds him/herself in the sign-up page.  
   2. The user fills in an id, name(nickname), status message, password and identical confirm password.  
-  3. The user clicks ‘Sign Up’ button.
+  3. The user clicks the ‘Sign Up’ button.
   4. The new account is created in the database and the user is redirected to the login page.
-* Exceptions: The user does not fill information or password and confirm password are different or fills unacceptable information.
-* Acceptance tests: 
-  1. Given the user has not filled password yet, 
-  2. When the user clicks ‘Sign Up’ button,
-  3. Then the user should see an alert "You must fill the password field."
+* Exceptions: The user does not fill in information or password and confirm password are different or fills unacceptable information.
 
 
 ##### Study alone and monitor studying
@@ -48,61 +61,67 @@
 * Preconditions: The user must be logged in and has a webcam.
 * Triggers: The user clicks the ‘Study’ button at home.
 * Scenarios:
-  1. The user chooses study alone mode
-  2. The user chooses subject to study
-  3. System switches to monitoring mode
-  4. Every 3 second the system takes snapshot with webcam
-  5. System determines the user’s concentration by analyzing snapshot and cookies based on three criteria
+  1. The user chooses to study alone mode.
+  2. The user chooses a subject to study.
+  3. System switches to monitoring mode.
+  4. Every 3 seconds, the system takes a snapshot with a webcam.
+  5. System determines the user’s concentration by analyzing snapshots and cookies based on three criteria.
         1. Drowsiness
         2. Absent
         3. Distracted
   6. The user’s concentration gauge is updated with the system's inferred not concentrated / concentrated ratio.
-  7. The user clicks the check box next to the subject when he/she wants to study the other subject.
+  7. The user clicks the checkbox next to the subject when he/she wants to study the other subject.
   8. The user can monitor his/her concentration gauge by bar and study times at the bottom.
   9. When the user is absent for more than 30 minutes or clicks the 'stop’ button, he/she is redirected to the statistics and analysis page.
 * Acceptance Test:
-  1. When the user hits the ‘study’ button, then ask the user to decide mode.  
-  2. When the user chooses study alone mode, then the system asks the user to choose subject to study and transits to monitoring mode.  
-  3. Given monitoring mode, the system starts with the chosen subject and automatically fetches snapshot and cookies at set intervals.  
-  4. Given a snapshot and cookies system infer the user’s concentration.  
-      - When the user is absent, then the system infer properly with the given snapshot.
-      - When the user is drowsy, then the system infer properly with the given snapshot.  
-      - When the user is searching or watching things that are not related to the topic, then the    system infer properly with given cookies.  
-      - When the user is distracted, then the system infer properly with the given snapshot. 
-  5. Given system inference data, Study time and concentration gauge at the bottom updated. 
-  6. When the user is absent for 30 minutes
-  7. Then redirect to statistics and analysis page.  
-  8. When the user clicks ‘stop’ button, redirect to statistics and analysis page.  
-  9. When redirects to the statistics and analysis page, study time and concentration gauge are updated to database.  
+  - Given the user is logged in,
+    - When the user hits the ‘study’ button, 
+      -Then the user is asked to decide mode.  
+    - When the user chooses study alone mode, 
+      -Then the user is asked to choose a subject to study and is redirected to monitoring mode.  
+  - Given monitoring mode, 
+      -Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
+  - Given a snapshot and cookies system infer the user’s concentration.  
+    - When the user is absent, then the system infers properly with the given snapshot.
+    - When the user is drowsy, then the system infers properly with the given snapshot.  
+    - When the user is searching or watching things that are not related to the topic, then the system infers properly with given cookies.  
+    - When the user is distracted, then the system infers properly with the given snapshot. 
+  - Given system inference data, the study time and concentration gauge at the bottom is updated. 
+    - When the user is absent for 30 minutes
+      - Then the user is redirected to the statistics and analysis page.  
+    - When the user clicks the ‘stop’ button, he is redirected to statistics and analysis page.  
+    - When the user is redirected to the statistics and analysis page, study time and concentration gauge are updated to the database.  
 
 
 
-##### Group Study  
+##### Group Study  🔥
 * Actors: Users who want to study in groups
 * Precondition: The user has a group joined in and has a webcam. 
-* Trigger: The user clicks ‘Study with Me’ at homepage or group page. 
+* Trigger: The user clicks the ‘Study with Me’ button in the homepage or group page. 
 * Scenario: 
   1. The user selects which group to study with.
   2. The user selects which subject to study.
-  3. The user finds they are in the study room page.
+  3. The user finds they are in the ‘Group Study’ page.
   4. The user can see other member’s webcam & status (studying, distracted) & their concentration gauge, which is synchronously ordered by concentration gauge.
   5. The user can send chat messages to others.
-  6. The user can change subjects or exit the study room.
+  6. The user can change subjects or exit the ‘Group study’ page.
 * Acceptance test: 
-   1. Given two users are in the same group,
-   2. When the user clicks ‘Study with Me’ and selects the group and subject, 
-   3. Then they should be in the study room, see the other’s webcam and status.  
-   1. Given the user is in the study room,
-   2. When the user writes chat messages and clicks ‘Send’ button,
-   3. Then the user should see the message is uploaded at the chat window.
-   4. When the user click ‘Exit’ button,
-   5. Then the user should go back to the ‘Statistics & Analysis’ page.
-   6. When the users concentration gauge order is changed, then the order of members
+   - Given two users are in the same group,
+     - When the user clicks the ‘Study with Me’ button and selects the group and subject, 
+       - Then he is redirected to the ‘group study’ page , seeing the other’s webcam and status.  
+   - Given the user is in the ‘Group Study’ page,
+     - When the user writes chat messages and clicks the ‘Send’ button,
+       - Then the user should see the message is uploaded at the chat window.
+   - When the users concentration gauge order is changed,
+      - Then the order of members is changed, sorted by the concentration gauge descendingly.
+     - When the user clicks the ‘Exit’ button,
+       - Then the user should go back to the ‘Statistics & Analysis’ page.
 
-##### Group
+
+##### Group 🤝
 * Actors: Users who want to manage their groups
 * Predictions: The user is logged in.
-* Trigger: The user clicks ‘Groups’ in the homepage.
+* Trigger: The user clicks the ‘Group’ button in the homepage.
 * Scenario:
   1. The user checks the groups they are in.
   2. The user joins the existing group. If the group is a private group, the user should enter a password. if the group is a public group, the user can just join the group.
@@ -113,106 +132,116 @@
   - To make a private group, a password cannot be null.
   - To join a private group, the user should enter a password.
 * Acceptance test:
-  1. Given the user is in the homepage,
-  2. When the user click groups at homepage,
-  3. Then the user finds himself at the group page.
-  4. Then the user can see each group’s average study time, the number of members, and announcement.
-  1. Given the user is in the group page,
-  2. When the user clicks group name, which they already joined in,
-  3. Then the user can see group members and each member’s study time & status message.
-  4. When the user enters keyword and clicks search button,
-  5. Then the user can search existing groups related with the keyword.
-  6 .When the user clicks group name which they are not joined in & the group is public,
-  7. When the user clicks group name which they are not joined in & the group is private & enter password,
-  8. Then the user can join the group.
-  9. When the user clicks the add group button,
-  10. Then the user should see the add pop-up.
-  11. Given the user is at the add pop-up.
-  12. When the user fills up the form, that is, group name, announcement, private or public, and password when private.
-  13. When the user click confirm button
-  14. Then new group is added to group page.
+  - Given the user is in the homepage,
+    - When the user clicks groups in the homepage,
+      - Then the user is redirected to the group page.
+      - Then the user can see each group’s average study time, the number of members, and announcement.
+  - Given the user is in the group page,
+    - When the user clicks group name, which they already joined in,
+      - Then the user can see group members and each member’s study time & status message.
+    - When the user enters keyword and clicks the ‘search’ button,
+      - Then the user can search existing groups related with the keyword.
+    - When the user clicks group name which they are not joined in & the group is public,
+    - When the user clicks group name which they are not joined in & the group is private & enter password,
+      - Then the user can join the group.
+    - When the user clicks the ‘add group’ button,
+      - Then the user should see the add pop-up.
+  - Given the user is at the add pop-up.
+    - When the user fills up the form, that is, group name, announcement, private or public, and password when private,
+    - When the user clicks the ‘confirm’ button,
+      - Then a new group is added to the group page.
+    - When the user clicks the ‘delete’ button next to the ex) ‘swpp group’,
+      - Then the user leaves the ‘swpp group’.
 
 ##### My Page
 * Actors: Users who want to change their personal information
 * Precondition: The user is logged in.
-* Trigger: The user clicks ‘My Page’ at homepage.
+* Trigger: The user clicks the ‘My Page’ button at homepage.
 * Scenario:
   1. The user checks one’s information, including ID, name, status message.
   2. The user can change one’s password and status message.
 * Exception: Password should not be null.
 * Acceptance test
-  1. Given the user is in the homepage,
-  2. When the user clicks ‘My Page’ button,
-  3. Then the user finds himself at My Page.
-  4. Then the user can see his ID, name, and status message.
-  1. Given the user is in mypage.
-  2. When the user edits short message and clicks status message change button
-  3. Then the status message is edited.
-  1. When the user clicks password change button
-  2. Then the change-password-pop-up will appear.
-  1. Given the user is at change-password-pop-up.
-  2. When the user enters new password and click confirm
-  3. Then the user’s password is changed.
+  - Given the user is in the homepage,
+    - When the user clicks the ‘My Page’ button,
+      - Then the user is redirected to mypage.
+      - Then the user can see his ID, name, and status message.
+  - Given the user is in mypage,
+    - When the user edits short message and clicks the ‘status-message-change’ button,
+      - Then the status message is edited.
+    - When the user clicks the ‘password-change’ button,
+      - Then the change-password-pop-up is shown.
+  - Given the user is at change-password-pop-up,
+    - When the user enters new password and clicks confirm,
+      - Then the user’s password is changed.
 
-##### Statistics and Analysis
+##### Statistics and Analysis 📊
 * Actors: the users who want to analysis their study patterns
 * Preconditions: the user must use the monitoring service at least once
-* Triggers: the user clicks ‘Statistics and Analysis’ button in the homepage
+* Triggers: the user clicks Statistics and Analysis in the menu bar in the homepage
 * Scenarios: 
   1. The user can see his/her study pattern and study history by daily and weekly statistics.
-  2. Daily and weekly total time, study time, wasted time and pie charts with statistics on each subject are shown at the left.
+  2. Daily and weekly total time, study time, wasted time, and pie charts with statistics on each subject are shown at the left.
   3. The user can see intuitively how much he/she has studied this month with the green colors on the calendar shown at the right.
   4. The more the user studies, the darker the green colors on the calendar.
-  5. The user can click on a specific day on the calendar to see the data of the day
+  5. The user can clicks on a specific day on the calendar to see the data of the day
 * Acceptance Test:
-  1. When the user hits the arrow button, 
-  2. Then the study history of the day should be shown.
-  3. When the user hits the home button,
-  4. Then he/she finds himself/herself in the homepage.
-  5. Given daily and weekly data, 
-  6. Then statistics on each day and each week should be shown properly.
-  7. Given data on each subject, 
-  8. Then daily and weekly pie charts should be shown properly.
-  9. When the user clicks on a specific day on the calendar, 
-  10. Then the statistics at the left side should be updated with the data.
-  11. Given daily data, 
-  12. Then the background green color of each day in the calendar should change according to the data.
-
+  - Given the user is in the homepage,
+    - When the user clicks Statistics and Analysis in the homepage,
+      - Then the user is redirected to the Statistics and Analysis page.
+  - Given the user is in the statistics page,
+      - Then statistics on each day and each week are shown properly.
+      - Then daily and weekly pie charts are shown properly at the left side.
+      - Then monthly data are shown in the calendar at the right side.
+    - When the user hits the arrow button, 
+      - Then the study history of the day is shown.
+    - When the user clicks on a specific day on the calendar, 
+      - Then the statistics at the left side is updated with the data.
 
 ##### Ranking
 * Actors : Every user
 * Preconditions : the user must be a registered user and logged in.
-* Triggers: the user clicks 'Ranking' in the menu bar.
-* Scenarios: The page shows three categories: [All], [Group], [Hall of Fame]. [All] shows all the user's study time ranking, [Group] shows ranking inside a specific group (which you can select), and [Hall of Fame] shows the best user.
+* Triggers: the user clicks the 'Ranking' button in the menu bar.
+* Scenarios: 
+  1. The page shows three categories: [All], [Group], [Hall of Fame], sorted by studying time in descending order.
+  2. [All] shows all the user's study time ranking,
+  3. [Group] shows ranking inside a specific group (which you can select)
+  4. [Hall of Fame] shows the best user.
 * Exceptions: the user has no group entered in.
 * Acceptance tests: 
-  1. Given the user who is logged in, 
-  2. When the user clicks Ranking in the menu bar,
-  3. Then the user should see Ranking page.
-
+  - Given the user who is logged in, 
+    - When the user clicks Ranking in the menu bar,
+      - Then the user is redirected to the Ranking page. 
+  - Then the user can see the page categorized by all user group and joined group, showing the rank #1 user from the all-user group.
+  - Given the user is in the ranking page,
+    - when the users clicks the ‘select-another-group’ button,
+      - Then the users can see another joined-group’s rank.
 
 ##### Timetable
 * Actors : Every user
 * Preconditions : the user must be a registered user and logged in.
-* Triggers: the user clicks 'Timetable' in the menu bar.  
+* Triggers: the user clicks 'Timetable' button in the menu bar.  
 * Scenarios: 
-  1. The page shows your schedule in the timetable. 
-  2. You can add new schedules. 
-  3. If you click each schedule, detailed description shows up at the right section.  
+  1. The page shows the schedule in the timetable. 
+  2. the user can add new schedules. 
+  3. If the user clicks each schedule, a detailed description shows up at the right section.  
 * Exceptions: the user has no schedule.  
 * Acceptance tests: 
-  1. Given the user is in homepage
-  2. When the user clicks Timetable in the menu bar,
-  3. Then the user is redirected to the timetable page, and can see the timetable and list of subjects
-  1. Given the user is in the timetable
-  2. When the user clicks the subject in time table
-  3. Then edit/delete pop-up is shown.
-  1. When the user clicks add timetable button
-  2. Then add timetable pop-up is shown
-  1. When the user clicks add subject button
-  2. Then add subject pop-up is shown
-  1. When the user clicks delete subject button at ex) swpp,
-  2. Then the subject ‘swpp’ is deleted
+  - Given the user is in homepage,
+    - When the user clicks Timetable in the menu bar,
+      - Then the user is redirected to the timetable page.
+      - Then the user can see the timetable and list of subjects.
+  - Given the user is in the timetable,
+    - When the user clicks the subject in the time table,
+      - Then edit/delete pop-up is shown.
+    - When the user clicks the ‘add timetable’ button,
+      - Then add timetable pop-up is shown.
+    - When the user clicks the ‘add subject’ button,
+      - Then add subject pop-up is shown.
+    - When the user clicks the ‘delete subject’ button at ex) swpp,
+      - Then the subject ‘swpp’ is deleted.
+    - When the user clicks the ‘edit subject’ button at ex) swpp,
+      - Then the subject ‘swpp’-edit pop-up is shown.
 
 
 
@@ -221,5 +250,4 @@
 
 ### the user Interface Requirements
 
-![](https://github.com/junhyekh/test/blob/main/draft-1.png)
 
