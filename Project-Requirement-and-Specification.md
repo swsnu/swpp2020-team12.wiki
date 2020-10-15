@@ -244,5 +244,4 @@ Rev. 1.0 2020-10-15 - initial version
 
 
 ### the user Interface Requirements
-
-
+![](https://github.com/junhyekh/test/blob/main/draft-1.png)
