@@ -4,6 +4,8 @@
 ## Caffeine Camera: 김대은, 김종호, 김진환, 한준혁
 ### Document revision history
 
+Rev. 1.0 2020-10-15 - initial version
+
 ### Project Abstract
 
   In the era of COVID-19, many tasks and classes are done online, and they use web-cams to connect with others. However, in this circumstance, maintaining their efficiency is hard due to many constraints. Caffeine camera is a webcam-based service that satisfies users’ desire to improve efficiency. This service helps users to improve their concentration while studying and to achieve their goal with three categories: Monitor, Analyze and Motivate. First, ‘Monitor’ logs how much time you study within a day while detecting the quality of studying with machine learning features. Our pre-trained machine learning automatically measures your concentration by analyzing snapshots and cookies with three criteria – drowsiness, absent, distracted. Second, ‘Analyze’ is a statistics service that shows the user's own daily/weekly/categorical study routine including total study hours, waste-concentration ratio and study history. Last, ‘Motivate’ gives users two ways to stimulate their motivation. The ranking chart allows users to compare their own results with the whole other users and groups’ members. Also, it allows users to study together with group members by group-study service, which provides the place for users to compete for concentration gauge with group members in real-time. Users can fully dive into their tasks through the real-time reflection of rankings.
