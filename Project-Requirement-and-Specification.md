@@ -71,11 +71,11 @@ Rev. 1.0 2020-10-15 - initial version
 * Acceptance Test:
   - Given the user is logged in,  
     - When the user hits the ‘study’ button,  
-      -Then the user is asked to decide mode.  
+      - Then the user is asked to decide mode.  
     - When the user chooses study alone mode,  
-      -Then the user is asked to choose a subject to study and is redirected to monitoring mode.  
+      - Then the user is asked to choose a subject to study and is redirected to monitoring mode.  
   - Given monitoring mode,  
-      -Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
+      - Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
   - Given a snapshot and cookies system infer the user’s concentration,  
     - When the user is absent,  
       - Then the system infers properly with the given snapshot.  
