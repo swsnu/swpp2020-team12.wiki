@@ -69,19 +69,19 @@ Rev. 1.0 2020-10-15 - initial version
   8. The user can monitor his/her concentration gauge by bar and study times at the bottom.
   9. When the user is absent for more than 30 minutes or clicks the 'stop’ button, he/she is redirected to the statistics and analysis page.
 * Acceptance Test:
-  - Given the user is logged in,
-    - When the user hits the ‘study’ button, 
+  - Given the user is logged in,  
+    - When the user hits the ‘study’ button,  
       -Then the user is asked to decide mode.  
-    - When the user chooses study alone mode, 
+    - When the user chooses study alone mode,  
       -Then the user is asked to choose a subject to study and is redirected to monitoring mode.  
-  - Given monitoring mode, 
+  - Given monitoring mode,  
       -Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
   - Given a snapshot and cookies system infer the user’s concentration,  
-    - When the user is absent, 
-      - Then the system infers properly with the given snapshot.
-    - When the user is drowsy, 
+    - When the user is absent,  
       - Then the system infers properly with the given snapshot.  
-    - When the user is searching or watching things that are not related to the topic, 
+    - When the user is drowsy,   
+      - Then the system infers properly with the given snapshot.   
+    - When the user is searching or watching things that are not related to the topic,  
       - Then the system infers properly with given cookies.  
     - When the user is distracted, 
       - Then the system infers properly with the given snapshot. 
