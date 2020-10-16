@@ -76,7 +76,7 @@ Rev. 1.0 2020-10-15 - initial version
       -Then the user is asked to choose a subject to study and is redirected to monitoring mode.  
   - Given monitoring mode, 
       -Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
-  - Given a snapshot and cookies system infer the user’s concentration.  
+  - Given a snapshot and cookies system infer the user’s concentration,  
     - When the user is absent, 
       - Then the system infers properly with the given snapshot.
     - When the user is drowsy, 
@@ -85,7 +85,8 @@ Rev. 1.0 2020-10-15 - initial version
       - Then the system infers properly with given cookies.  
     - When the user is distracted, 
       - Then the system infers properly with the given snapshot. 
-  - Given system inference data, the study time and concentration gauge at the bottom is updated. 
+  - Given system inference data, 
+      - Then the study time and concentration gauge at the bottom is updated. 
     - When the user is absent for 30 minutes,
       - Then the user is redirected to the statistics and analysis page.  
     - When the user clicks the ‘stop’ button, 
