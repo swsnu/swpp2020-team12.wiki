@@ -51,7 +51,7 @@ Rev. 1.0 2020-10-15 - initial version
 * Exceptions: The user does not fill in information or password and confirm password are different or fills unacceptable information.
 
 
-##### Study alone and monitor studying
+##### Study alone and monitor studying (sprint2)
 * Actors: The user who wants to monitor him/herself
 * Preconditions: The user must be logged in and has a webcam.
 * Triggers: The user clicks the ‘Study’ button at home.
@@ -77,19 +77,25 @@ Rev. 1.0 2020-10-15 - initial version
   - Given monitoring mode, 
       -Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
   - Given a snapshot and cookies system infer the user’s concentration.  
-    - When the user is absent, then the system infers properly with the given snapshot.
-    - When the user is drowsy, then the system infers properly with the given snapshot.  
-    - When the user is searching or watching things that are not related to the topic, then the system infers properly with given cookies.  
-    - When the user is distracted, then the system infers properly with the given snapshot. 
+    - When the user is absent, 
+      - Then the system infers properly with the given snapshot.
+    - When the user is drowsy, 
+      - Then the system infers properly with the given snapshot.  
+    - When the user is searching or watching things that are not related to the topic, 
+      - Then the system infers properly with given cookies.  
+    - When the user is distracted, 
+      - Then the system infers properly with the given snapshot. 
   - Given system inference data, the study time and concentration gauge at the bottom is updated. 
-    - When the user is absent for 30 minutes
+    - When the user is absent for 30 minutes,
       - Then the user is redirected to the statistics and analysis page.  
-    - When the user clicks the ‘stop’ button, he is redirected to statistics and analysis page.  
-    - When the user is redirected to the statistics and analysis page, study time and concentration gauge are updated to the database.  
+    - When the user clicks the ‘stop’ button, 
+      - Then he is redirected to statistics and analysis page.  
+    - When the user is redirected to the statistics and analysis page, 
+      - Then study time and concentration gauge are updated to the database.  
 
 
 
-##### Group Study  🔥
+##### Group Study  🔥 (sprint3)
 * Actors: Users who want to study in groups
 * Precondition: The user has a group joined in and has a webcam. 
 * Trigger: The user clicks the ‘Study with Me’ button in the homepage or group page. 
@@ -113,7 +119,7 @@ Rev. 1.0 2020-10-15 - initial version
        - Then the user should go back to the ‘Statistics & Analysis’ page.
 
 
-##### Group 🤝
+##### Group 🤝 (sprint3)
 * Actors: Users who want to manage their groups
 * Predictions: The user is logged in.
 * Trigger: The user clicks the ‘Group’ button in the homepage.
@@ -170,7 +176,7 @@ Rev. 1.0 2020-10-15 - initial version
     - When the user enters new password and clicks confirm,
       - Then the user’s password is changed.
 
-##### Statistics and Analysis 📊
+##### Statistics and Analysis 📊 (sprint4)
 * Actors: the users who want to analysis their study patterns
 * Preconditions: the user must use the monitoring service at least once
 * Triggers: the user clicks Statistics and Analysis in the menu bar in the homepage
@@ -193,7 +199,7 @@ Rev. 1.0 2020-10-15 - initial version
     - When the user clicks on a specific day on the calendar, 
       - Then the statistics at the left side is updated with the data.
 
-##### Ranking
+##### Ranking (sprint4)
 * Actors : Every user
 * Preconditions : the user must be a registered user and logged in.
 * Triggers: the user clicks the 'Ranking' button in the menu bar.
@@ -212,7 +218,7 @@ Rev. 1.0 2020-10-15 - initial version
     - when the users clicks the ‘select-another-group’ button,
       - Then the users can see another joined-group’s rank.
 
-##### Timetable
+##### Timetable (sprint2)
 * Actors : Every user
 * Preconditions : the user must be a registered user and logged in.
 * Triggers: the user clicks 'Timetable' button in the menu bar.  
