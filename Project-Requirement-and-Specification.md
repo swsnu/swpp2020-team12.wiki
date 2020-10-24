@@ -236,4 +236,5 @@ Rev. 1.1 2020-10-24 - integrate study alone mode
 
 
 ### the user Interface Requirements
-![](https://github.com/junhyekh/test/blob/main/draft-1.png)
+![](https://github.com/creambread-duck/test/blob/main/draft_2-1.png)
+
