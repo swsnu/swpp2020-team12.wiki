@@ -8,6 +8,7 @@ Rev. 1.0 2020-10-15 - initial version
 Rev. 1.1 2020-10-24 - integrate study alone mode
 
 
+
 ### Project Abstract
 
   In the era of COVID-19, many tasks and classes are done online, and they use web-cams to connect with others. However, in this circumstance, maintaining their efficiency is hard due to many constraints. Caffeine camera is a webcam-based service that satisfies users’ desire to improve efficiency. This service helps users to improve their concentration while studying and to achieve their goal with three categories: Monitor, Analyze and Motivate. First, ‘Monitor’ logs how much time you study within a day while detecting the quality of studying with machine learning features. Our pre-trained machine learning automatically measures your concentration by analyzing snapshots and cookies with three criteria – drowsiness, absent, distracted. Second, ‘Analyze’ is a statistics service that shows the user's own daily/weekly/categorical study routine including total study hours, waste-concentration ratio and study history. Last, ‘Motivate’ gives users two ways to stimulate their motivation. The ranking chart allows users to compare their own results with the whole other users and groups’ members. Also, it allows users to study together with group members by group-study service, which provides the place for users to compete for concentration gauge with group members in real-time. Users can fully dive into their tasks through the real-time reflection of rankings.
@@ -53,76 +54,58 @@ Rev. 1.1 2020-10-24 - integrate study alone mode
 * Exceptions: The user does not fill in information or password and confirm password are different or fills unacceptable information.
 
 
-##### Study alone and monitor studying (sprint2)
-* Actors: The user who wants to monitor him/herself
-* Preconditions: The user must be logged in and has a webcam.
-* Triggers: The user clicks the ‘Study’ button at home.
-* Scenarios:
-  1. The user chooses to study alone mode.
-  2. The user chooses a subject to study.
-  3. System switches to monitoring mode.
-  4. Every 3 seconds, the system takes a snapshot with a webcam.
-  5. System determines the user’s concentration by analyzing snapshots and cookies based on three criteria.
+##### Study  🔥 (sprint3)
+* Actors: Users who want to monitor their study in group
+* Precondition: The user has a group joined in and has a webcam. 
+* Trigger: The user clicks the ‘Study’ button in the homepage or group page. 
+* Scenario: 
+  1. The user selects which group to study with. If the user selects the group that has only one member-user himlself- user can study alone. __Revised 1.1.__
+  2. The user selects which subject to study.
+  3. The user finds they are in the ‘Study’ page.
+  4. System determines the user’s concentration by analyzing snapshots and cookies based on three criteria.
         1. Drowsiness
         2. Absent
         3. Distracted
-  6. The user’s concentration gauge is updated with the system's inferred not concentrated / concentrated ratio.
-  7. The user clicks the checkbox next to the subject when he/she wants to study the other subject.
-  8. The user can monitor his/her concentration gauge by bar and study times at the bottom.
-  9. When the user is absent for more than 30 minutes or clicks the 'stop’ button, he/she is redirected to the statistics and analysis page.
-* Acceptance Test:
-  - Given the user is logged in,  
-    - When the user hits the ‘study’ button,  
-      - Then the user is asked to decide mode.  
-    - When the user chooses study alone mode,  
-      - Then the user is asked to choose a subject to study and is redirected to monitoring mode.  
-  - Given monitoring mode,  
-      - Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
-  - Given a snapshot and cookies system infer the user’s concentration,  
-    - When the user is absent,  
-      - Then the system infers properly with the given snapshot.  
-    - When the user is drowsy,   
-      - Then the system infers properly with the given snapshot.   
-    - When the user is searching or watching things that are not related to the topic,  
-      - Then the system infers properly with given cookies.  
-    - When the user is distracted, 
-      - Then the system infers properly with the given snapshot. 
-  - Given system inference data, 
-      - Then the study time and concentration gauge at the bottom is updated. 
-    - When the user is absent for 30 minutes,
-      - Then the user is redirected to the statistics and analysis page.  
-    - When the user clicks the ‘stop’ button, 
-      - Then he is redirected to statistics and analysis page.  
-    - When the user is redirected to the statistics and analysis page, 
-      - Then study time and concentration gauge are updated to the database.  
+  5. The user’s concentration gauge is updated with the system's inferred not concentrated / concentrated ratio.
+  6. The user clicks the checkbox next to the subject when he/she wants to study the other subject.
+  7. The user can monitor his/her concentration gauge by bar and study time.
+  8. The user can see other member’s webcam & status (study time, distracted time) & their concentration gauge, which is synchronously ordered by study time.
+  9. The user can send chat messages to others.
+  10. When the user clicks the 'stop’ button, he/she is redirected to the statistics and analysis page.
 
-
-
-##### Group Study  🔥 (sprint3)
-* Actors: Users who want to study in groups
-* Precondition: The user has a group joined in and has a webcam. 
-* Trigger: The user clicks the ‘Study with Me’ button in the homepage or group page. 
-* Scenario: 
-  1. The user selects which group to study with.
-  2. The user selects which subject to study.
-  3. The user finds they are in the ‘Group Study’ page.
-  4. The user can see other member’s webcam & status (studying, distracted) & their concentration gauge, which is synchronously ordered by concentration gauge.
-  5. The user can send chat messages to others.
-  6. The user can change subjects or exit the ‘Group study’ page.
 * Acceptance test: 
-   - Given two users are in the same group,
-     - When the user clicks the ‘Study with Me’ button and selects the group and subject, 
-       - Then he is redirected to the ‘group study’ page , seeing the other’s webcam and status.  
-   - Given the user is in the ‘Group Study’ page,
-     - When the user writes chat messages and clicks the ‘Send’ button,
-       - Then the user should see the message is uploaded at the chat window.
-   - When the users concentration gauge order is changed,
-      - Then the order of members is changed, sorted by the concentration gauge descendingly.
-     - When the user clicks the ‘Exit’ button,
-       - Then the user should go back to the ‘Statistics & Analysis’ page.
+   - Given the user is logged in,  
+      - When the user hits the ‘Study’ button,    
+        - Then the user is asked to choose a subject to study and is redirected to ‘Study’ page.
+    - Given monitoring mode,  
+        - Then the system starts with the chosen subject and automatically fetches snapshots and cookies at set intervals.  
+    - Given a snapshot and cookies system infer the user’s concentration,  
+      - When the user is absent,  
+        - Then the system infers properly with the given snapshot.  
+      - When the user is drowsy,   
+        - Then the system infers properly with the given snapshot.   
+      - When the user is searching or watching things that are not related to the topic,  
+        - Then the system infers properly with given cookies.  
+      - When the user is distracted, 
+        - Then the system infers properly with the given snapshot. 
+    - Given system inference data, 
+        - Then the study time and concentration gauge at the bottom is updated. 
+      - When the user is absent for 30 minutes,
+        - Then the user is redirected to the statistics and analysis page.  
+      - When the user clicks the ‘stop’ button, 
+        - Then he is redirected to statistics and analysis page.  
+      - When the user is redirected to the statistics and analysis page, 
+        - Then study time and concentration gauge are updated to the database. 
+     - Given two users are in the same study page,
+       - When the user writes chat messages and clicks the ‘Send’ button,
+         - Then the user should see the message is uploaded at the chat window.
+       - When the users’ study time order is changed,
+         - Then the order of members is changed, sorted by the study time descendingly.
+       - When the user clicks the ‘Exit’ button,
+         - Then the user should go back to the ‘Statistics & Analysis’ page.
 
 
-##### Group 🤝 (sprint3)
+##### Group 🤝 (sprint2)
 * Actors: Users who want to manage their groups
 * Predictions: The user is logged in.
 * Trigger: The user clicks the ‘Group’ button in the homepage.
