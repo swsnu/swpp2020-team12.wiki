@@ -5,6 +5,8 @@
 ### Document revision history
 
 Rev. 1.0 2020-10-15 - initial version
+Rev. 1.1 2020-10-24 - integrate study alone mode
+
 
 ### Project Abstract
 
