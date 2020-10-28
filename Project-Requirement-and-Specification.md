@@ -6,6 +6,7 @@
 
 Rev. 1.0 2020-10-15 - initial version
 Rev. 1.1 2020-10-24 - integrate study alone mode
+Rev. 1.2 2020-10-29 - update UI
 
 
 
@@ -236,5 +237,5 @@ Rev. 1.1 2020-10-24 - integrate study alone mode
 
 
 ### the user Interface Requirements
-![](https://github.com/creambread-duck/test/blob/main/draft_2-1.png)
+![](https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true)
 
