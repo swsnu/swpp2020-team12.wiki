@@ -6,7 +6,7 @@
 
 Rev. 1.0 2020-10-15 - initial version
 Rev. 1.1 2020-10-24 - integrate study alone mode
-Rev. 1.2 2020-10-29 - update UI
+Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking
 
 
 
@@ -194,13 +194,12 @@ Rev. 1.2 2020-10-29 - update UI
   1. The page shows three categories: [All], [Group], [Hall of Fame], sorted by studying time in descending order.
   2. [All] shows all the user's study time ranking,
   3. [Group] shows ranking inside a specific group (which you can select)
-  4. [Hall of Fame] shows the best user.
 * Exceptions: the user has no group entered in.
 * Acceptance tests: 
   - Given the user who is logged in, 
     - When the user clicks Ranking in the menu bar,
       - Then the user is redirected to the Ranking page. 
-  - Then the user can see the page categorized by all user group and joined group, showing the rank #1 user from the all-user group.
+  - Then the user can see the page categorized by all user group and joined group.
   - Given the user is in the ranking page,
     - when the users clicks the ‘select-another-group’ button,
       - Then the users can see another joined-group’s rank.
