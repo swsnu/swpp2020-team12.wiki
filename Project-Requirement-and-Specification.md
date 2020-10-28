@@ -170,7 +170,7 @@ Rev. 1.1 2020-10-24 - integrate study alone mode
   1. The user can see his/her study pattern and study history by daily and weekly statistics.
   2. Daily and weekly total time, study time, wasted time, and pie charts with statistics on each subject are shown at the left.
   3. The user can see intuitively how much he/she has studied this month with the green colors on the calendar shown at the right.
-  4. The more the user studies, the darker the green colors on the calendar.
+  4. The more the user studies, the darker the green colors on the calendar. (study time / 8 hour)
   5. The user can clicks on a specific day on the calendar to see the data of the day
 * Acceptance Test:
   - Given the user is in the homepage,
