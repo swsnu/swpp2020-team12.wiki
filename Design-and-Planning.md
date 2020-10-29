@@ -20,6 +20,7 @@ Our service consists of frontend, backend, and some external services. React and
 ## Frontend
 ### Components
 <img src="https://github.com/creambread-duck/test/blob/main/components.png?raw=true">
+
 - Sign in page(/signin)
   - Sign in
   - If the user clicks ‘Sign In’ button with correct ID and PW, redirect to the ‘/’ page
