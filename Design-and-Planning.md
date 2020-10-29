@@ -21,6 +21,65 @@ Our service consists of frontend, backend, and some external services. React and
   - Sign in
   - If the user clicks ‘Sign In’ button with correct ID and PW, redirect to the ‘/’ page
   - If the user clicks ‘Sign up’ button, redirect to the ‘/signup’ page
+- Sign up page(/signup)
+  - Sign up a new user
+  - Get ‘ID’, ‘Name’,  ‘Password’, ‘Status Message’ as user inputs
+  - If the user clicks ‘Sign Up’ button with correct data, redirect to the ‘/signin’ page
+  - If the user clicks ‘Cancel’ button, redirect to the ‘/signin’ page
+
+- Main page(/)
+  - Shows menu.
+  - If the user clicks ‘Menu’ button, shows the menu.
+  - If the user clicks ‘Menu’ button again, fold the menu.
+  - If the user clicks ‘Study’ button, redirect to the ‘/study’ page
+  - If the user clicks ‘Mypage’ button, redirect to the ‘/mypage’ page
+  - If the user clicks ‘Subject’ button, redirect to the ‘/subject' page
+  - If the user clicks ‘Group’ button. redirect to the ‘/group’ page
+  - If the user clicks ‘Statistic and analysis’ button, redirect to the ‘/analysis’ page.
+  - If the user clicks ‘Ranking’ button, redirect to the ‘/ranking’ page.
+
+- Mypage(/mypage)
+  - Shows user’s information
+  - If the user clicks ‘Password Change’ button, ‘Password change’ pop-up is shown. The user may fill the new password form and clicks ‘Confirm’ button to change password.
+  - If the user clicks ‘Change’ button, ‘Short message change’ pop-up is shown. The user may fill the New message input and click ‘‘Confirm’ button to change status message.
+
+
+- Group(/group/)
+  - Show a subscribed groups list and search new group. 
+  - If the user clicks the 'Create Group’ button, show a pop-up with the new group form. The user may create a new group by filling the group name and group description and click ‘Confirm’ button. If the user wants it to be a private group, fill password input during creation. The user may quit the pop-up without forming.
+  - If the user clicks ‘Group name’ of the subscribed group, show a pop-up window with the group's info. The user can see the group's name, group’s description, and group members’ name, study time and short message. The user may leave the group by clicking ‘Delete’ button. The user also can start study with groups by click ‘study with me’ button. The user can quit the pop-up window by clicking ‘ok’ button.
+  - If the user writes the group’s name to search for, then clicks ‘Search’ button, shows the list of groups that contain search terms in their name. If the user clicks the group name of searched result, he is redirected to the group info page.  
+
+
+- group info (/group/:group_id) 
+  -Show group’s information including group’s name, description, the number of members  and average of study times and concentration gauge of the members. 
+  -The user may join the group by click ‘join’ button. If the group is private, confirm-window asks the user to submit a password to join the group.
+
+- Subject(/subject)
+  - Shows a list of user’s subjects.
+  - If the user clicks the 'Create Subject’ button, show a pop-up with the new subject form. The user may create a new subject by filling the subject name, time, description and click ‘Confirm’ button. 
+  - If the user clicks ‘subject name’ show a pop-up window with the subject's info.
+
+
+- Statistics & analysis (/statistics_analysis)
+  - Shows daily and weekly analysis and a calendar which shows data for each day
+  - If the user clicks ‘history’ button, shows the user’s history
+  - If the user clicks a specific day on the calendar, analysis of the corresponding day will be shown
+
+- Choosing_group(/choosing_group)
+  - Shows a list of created groups
+  - If the user clicks ‘Study with me!’ button, redirect to the ‘/study’ page
+
+- Study (/study/:group_id’)
+  - Records users’ study with webcam
+  - If the user clicks ‘change subject’ button, show a pop-up window with subject list
+  - If the user enters chat message and click ‘enter’ button, the message is uploaded
+  - If the user clicks ‘exit’ button, ends recording and redirects to the ‘/statistics_analysis’ page
+
+- Ranking (/ranking)
+  - Shows total and group ranking between users
+  - If user clicks ‘select another group’, show a pop-up window with group lists that user joined
+  - If the user clicks ‘Monthly’ of ‘Daily’, show ranking of users by monthly/daily study times.
 
 
 
