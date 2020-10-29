@@ -11,12 +11,15 @@ Our service consists of frontend, backend, and some external services. React and
 ## Models
 <img src="https://github.com/creambread-duck/test/blob/main/KakaoTalk_20201030_003501501.png?raw=true">
 
+## Controller
+<img src="https://github.com/creambread-duck/test/blob/main/controller.png?raw=true">
 
 ## View
 <img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
 
 ## Frontend
 ### Components
+<img src="https://github.com/creambread-duck/test/blob/main/components.png?raw=true">
 - Sign in page(/signin)
   - Sign in
   - If the user clicks ‘Sign In’ button with correct ID and PW, redirect to the ‘/’ page
@@ -82,7 +85,7 @@ Our service consists of frontend, backend, and some external services. React and
   - If the user clicks ‘Monthly’ of ‘Daily’, show ranking of users by monthly/daily study times.
 
 
-
+## Backend
 
 
 
