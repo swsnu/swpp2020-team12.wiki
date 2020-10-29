@@ -155,6 +155,7 @@ Our service consists of frontend, backend, and some external services. React and
 # Planning
 ## Sprint Progress
 <img src="https://github.com/creambread-duck/test/blob/main/progress.png?raw=true">
+
 ## Implementing Plan
 |<center>Page</center>|<center>Feature</center>|<center>Difficulties</center>|<center>Time</center>|<center>Sprints</center>|<center>Assigned</center>|<center>Chanllenge</center>|
 |:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
