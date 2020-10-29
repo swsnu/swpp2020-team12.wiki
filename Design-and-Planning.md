@@ -16,3 +16,18 @@ Our service consists of frontend, backend, and some external services. React and
 ### UI
 <img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
 
+
+
+
+
+
+
+
+
+# Testing Plan
+## Unit testing
+Units of both Front-end and Back-end will be tested to insure the service. Front-end(react, redux) will be tested with enzyme and jest. Back-end(django) will be tested with python unittest module. Our goal of coverage for unit testing is 80%.
+
+## Functional Testing
+Front-end will be tested with Jest and Enzyme by mocking data and the server. Back-end will be tested with Python unittest module to check API functionalities. Mocked data and clients will be used to make appropriate test stories.
+
