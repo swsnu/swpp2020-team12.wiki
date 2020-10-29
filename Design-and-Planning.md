@@ -89,6 +89,7 @@ Our service consists of frontend, backend, and some external services. React and
 <img src="https://github.com/creambread-duck/test/blob/main/component_relation.png?raw=true">
 
 ### State
+|<center>Reducer</center>|<center>State</center>|
 |:--------:|:--------:|
 |UserReducer|isLoggedin|
 |GroupReducer|myGroupList|
