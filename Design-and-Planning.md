@@ -85,6 +85,9 @@ Our service consists of frontend, backend, and some external services. React and
   - If user clicks ‘select another group’, show a pop-up window with group lists that user joined
   - If the user clicks ‘Monthly’ of ‘Daily’, show ranking of users by monthly/daily study times.
 
+### Components Relation
+<img src="https://github.com/creambread-duck/test/blob/main/component_relation.png?raw=true">
+
 
 ## Backend
 
