@@ -119,7 +119,7 @@ Our service consists of frontend, backend, and some external services. React and
 # Planning
 ## Implementing Plan
 |<center>Page</center>|<center>Feature</center>|<center>Difficulties</center>|<center>Time</center>|<center>Sprints</center>|<center>Assigned</center>|<center>Chanllenge</center>|
-|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
 |Signin|sign in and go to the main page|1|1|5|김진환||
 |Main|redirect to other pages|1|1|5|한준혁||
 |Study|activate webcam|3|2|3|한준혁||
