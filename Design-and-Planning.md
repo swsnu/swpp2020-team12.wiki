@@ -18,9 +18,9 @@ Our service consists of frontend, backend, and some external services. React and
 ## Frontend
 ### Components
 - Sign in page(/signin)
- - Sign in
- - If the user clicks ‘Sign In’ button with correct ID and PW, redirect to the ‘/’ page
- - If the user clicks ‘Sign up’ button, redirect to the ‘/signup’ page
+  - Sign in
+  - If the user clicks ‘Sign In’ button with correct ID and PW, redirect to the ‘/’ page
+  - If the user clicks ‘Sign up’ button, redirect to the ‘/signup’ page
 
 
 
