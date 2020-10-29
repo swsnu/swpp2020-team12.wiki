@@ -120,13 +120,26 @@ Our service consists of frontend, backend, and some external services. React and
 ## Implementing Plan
 |<center>Page</center>|<center>Feature</center>|<center>Difficulties</center>|<center>Time</center>|<center>Sprints</center>|<center>Assigned</center>|<center>Chanllenge</center>|
 |:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-|Signin|Sign in and go to the main page|1|1|5|김진환||
-||||||||
-||||||||
-||||||||
-||||||||
-||||||||
-||||||||
+|Signin|sign in and go to the main page|1|1|5|김진환||
+|Main|redirect to other pages|1|1|5|한준혁||
+|Study|activate webcam|3|2|3|한준혁||
+||screenshot webcam |4|3|3|한준혁||
+||analyze image|5|3|4|한준혁||
+||chatting|5|3|5|한준혁  김종호  김진환|use deep learning API|
+|Mypage|change password|1|1|5|한준혁|use channels and chat|
+||change message|1|1|5|김종호||
+|Group|see joined group|2|2|2|한준혁  김종호  김진환||
+||search & join group|3|2|2|한준혁  김종호  김진환||
+||add group|1|1|2|한준혁  김종호  김진환||
+||delete group|2|1|2|한준혁  김종호  김진환||
+|Analysis|daily analysis|3|2|4|김진환|srot data|
+||weekly analysis|3|2|4|김진환|srot data|
+||daily stat|4|3|4|한준혁  김진환||
+|Ranking|show rank|3|2|4|김진환|srot data|
+|subject|show subjects and timetable|2|2|3|한준혁  김종호||
+||add subject|1|1|3|김종호||
+||delete and edit subject|1|1|3|김종호||
+
 
 
 ## Testing Plan
