@@ -11,3 +11,8 @@ Our service consists of frontend, backend, and some external services. React and
 ## Models
 <img src="https://github.com/creambread-duck/test/blob/main/KakaoTalk_20201030_003501501.png?raw=true">
 
+
+## View
+### UI
+<img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
+
