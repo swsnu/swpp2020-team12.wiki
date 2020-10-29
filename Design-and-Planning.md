@@ -90,8 +90,10 @@ Our service consists of frontend, backend, and some external services. React and
 
 
 ## Backend
-
-
+### Rest API Structure
+|<center>Model</center>|<center>URL</center>|<center>GET</center>|<center>POST</center>|<center>PUT</center>|<center>DELETE</center>|
+|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+|User|user/signin|x|login|x|x|
 
 
 
