@@ -97,6 +97,24 @@ Our service consists of frontend, backend, and some external services. React and
 ||user/signout|logout|x|x|x|
 ||user/signup|x|create new user|x|x|
 ||user/info|get user information|x|change password and shortmessage|x|
+|Group|/group/:user_id/|get user’s group list|create group|x|x|
+||/group/:group_id|get specific group|x|join group|delete group|
+||/group/search/?groupname=input|search group by its name|x|x|x|
+|Subject|/subject|get user’s subjects|create new subject|x|x|
+||/subject/:subject_id|get specific subject|x|change subject info|delete subject|
+|Study|/study/status|get active study|start study change subject|stop study|x|
+||/study/infer|x|infer concentration with image|x|x|
+||/study/:study_room_id|get study info of members|x|x|x|
+|Ranking|/ranking/:day|get the daily top ten’s and the user’s data|x|x|x|
+||/ranking/:month|get the monthly top ten and the user’s data|x|x|x|
+||/ranking/:group_id/:day|get specific group’s daily data|x|x|x|
+||/ranking/:group_id/:month|get specific group’s monthly data|x|x|x|
+|Statistic|/statistic/:year/:month|get the user’s monthly data|x|x|x|
+||/statistic/:date|get the user’s weekly total data|x|x|x|
+||/statistic/:date/subjects|get the user’s daily study for each subject|x|x|x|
+|Chat|
+/chat/:stdy_room_id|get chat list|post new chat|x|x|
+
 
 
 
