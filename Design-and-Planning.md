@@ -88,6 +88,42 @@ Our service consists of frontend, backend, and some external services. React and
 ### Components Relation
 <img src="https://github.com/creambread-duck/test/blob/main/component_relation.png?raw=true">
 
+### State
+### Actions
+|<center>Reducer</center>|<center>Action</center>|<center>Function</center>|
+|:--------:|:--------:|:--------:|
+|Study|getRoomMember(group_id)|get the current studying info of active members of the study room.|
+||getMyStudyInfo()|get the current studying info of the user|
+||postCapturetoServer(img)|post the captured webcam image to server|
+||getMessage()|get chat messages from server|
+||postMessage(string)|post new message to server|
+||startStudy(subject, group_id)|start the studying with the chosen subject and group.|
+||endstudy(group_id)|end the current studying|
+||changeSubject(subject, group_id)|end the current studying and restart new studying with new subject|
+|Group|getGroups(user_id)|get user’s groups|
+||SearchGroups(group_name)|search groups by group name|
+||getGroup(group_id)|get selected group|
+||addGroup(data)|post new group|
+||deleteGroup(group_id)|delete selected user’s group|
+||joinGroup(group_id)|put user as group member|
+|Subject|getSubjects(user_id)|get user’s subjects|
+||getSubject(subject_id)|get user’s selected subject|
+||addSubject(data)|post new subject|
+||editSubject(subject_id)|put user’s selected subject|
+||deleteSubject(subject_id)|delete user’s selected subject|
+|User|signin(data)|send ID/Password to sign in|
+||signout()|sign out the current user|
+||loginstatus()|get the login status of the user|
+||changePassword(password)|change password of the user|
+||changeMessage(message)|change short message of the user|
+|Ranking|getDailyGroupTopTenList(group_id)|get the daily top-ten list of the group|
+||getDailyWholeTopTenList()|get the daily top-ten list of the whole users|
+||getMonthlyGroupTopTenList|get the monthly top-ten list of the group|
+||getMonthlyWholeTopTenList()|get the monthly top-ten list of the whole users|
+|Statistics and Analysis|getMonthlydata(year, month)|get the monthly study data of the user|
+||getWeeklydata(date)|get all study data of the user from a week before a specific day to a specific day|
+||getDailySubject(date)|get the user’s daily study for each subject|
+
 
 ## Backend
 ### Rest API Structure
@@ -117,6 +153,8 @@ Our service consists of frontend, backend, and some external services. React and
 
 
 # Planning
+## Sprint Progress
+<img src="https://github.com/creambread-duck/test/blob/main/progress.png?raw=true">
 ## Implementing Plan
 |<center>Page</center>|<center>Feature</center>|<center>Difficulties</center>|<center>Time</center>|<center>Sprints</center>|<center>Assigned</center>|<center>Chanllenge</center>|
 |:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
