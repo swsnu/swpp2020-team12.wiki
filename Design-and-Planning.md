@@ -45,15 +45,15 @@ Our service consists of frontend, backend, and some external services. React and
 
 
 - Group(/group/)
-  - Show a subscribed groups list and search new group. 
+  - Shows a subscribed groups list and search new group. 
   - If the user clicks the 'Create Group’ button, show a pop-up with the new group form. The user may create a new group by filling the group name and group description and click ‘Confirm’ button. If the user wants it to be a private group, fill password input during creation. The user may quit the pop-up without forming.
   - If the user clicks ‘Group name’ of the subscribed group, show a pop-up window with the group's info. The user can see the group's name, group’s description, and group members’ name, study time and short message. The user may leave the group by clicking ‘Delete’ button. The user also can start study with groups by click ‘study with me’ button. The user can quit the pop-up window by clicking ‘ok’ button.
   - If the user writes the group’s name to search for, then clicks ‘Search’ button, shows the list of groups that contain search terms in their name. If the user clicks the group name of searched result, he is redirected to the group info page.  
 
 
-- group info (/group/:group_id) 
-  -Show group’s information including group’s name, description, the number of members  and average of study times and concentration gauge of the members. 
-  -The user may join the group by click ‘join’ button. If the group is private, confirm-window asks the user to submit a password to join the group.
+- Group info (/group/:group_id) 
+  - Shows group’s information including group’s name, description, the number of members  and average of study times and concentration gauge of the members. 
+  - The user may join the group by click ‘join’ button. If the group is private, confirm-window asks the user to submit a password to join the group.
 
 - Subject(/subject)
   - Shows a list of user’s subjects.
