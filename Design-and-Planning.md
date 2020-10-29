@@ -94,6 +94,9 @@ Our service consists of frontend, backend, and some external services. React and
 |<center>Model</center>|<center>URL</center>|<center>GET</center>|<center>POST</center>|<center>PUT</center>|<center>DELETE</center>|
 |:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
 |User|user/signin|x|login|x|x|
+||user/signout|logout|x|x|x|
+||user/signup|x|create new user|x|x|
+||user/info|get user information|x|change password and shortmessage|x|
 
 
 
