@@ -93,10 +93,10 @@ Our service consists of frontend, backend, and some external services. React and
 ### Rest API Structure
 |<center>Model</center>|<center>URL</center>|<center>GET</center>|<center>POST</center>|<center>PUT</center>|<center>DELETE</center>|
 |:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-|User|user/signin|x|login|x|x|
-||user/signout|logout|x|x|x|
-||user/signup|x|create new user|x|x|
-||user/info|get user information|x|change password and shortmessage|x|
+|User|/user/signin|x|login|x|x|
+||/user/signout|logout|x|x|x|
+||/user/signup|x|create new user|x|x|
+||/user/info|get user information|x|change password and shortmessage|x|
 |Group|/group/:user_id/|get user’s group list|create group|x|x|
 ||/group/:group_id|get specific group|x|join group|delete group|
 ||/group/search/?groupname=input|search group by its name|x|x|x|
@@ -112,8 +112,7 @@ Our service consists of frontend, backend, and some external services. React and
 |Statistic|/statistic/:year/:month|get the user’s monthly data|x|x|x|
 ||/statistic/:date|get the user’s weekly total data|x|x|x|
 ||/statistic/:date/subjects|get the user’s daily study for each subject|x|x|x|
-|Chat|
-/chat/:stdy_room_id|get chat list|post new chat|x|x|
+|Chat|/chat/:stdy_room_id|get chat list|post new chat|x|x|
 
 
 
