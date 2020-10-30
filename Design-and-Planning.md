@@ -206,6 +206,6 @@ Units of both Front-end and Back-end will be tested to insure the service. Front
 ### Functional Testing
 Front-end will be tested with Jest and Enzyme by mocking data and the server. Back-end will be tested with Python unittest module to check API functionalities. Mocked data and clients will be used to make appropriate test stories.
 
-##Integration Testing
+### Integration Testing
 We will use Travis CI for integration testing.
 
