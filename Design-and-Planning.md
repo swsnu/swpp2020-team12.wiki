@@ -129,6 +129,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 |Group|getGroups(user_id)|get user’s groups|
 ||SearchGroups(group_name)|search groups by group name|
 ||getGroup(group_id)|get selected group|
+||getUnenrolledGroup(group_id)|get selected unenrolled group|
 ||addGroup(data)|post new group|
 ||deleteGroup(group_id)|delete selected user’s group|
 ||joinGroup(group_id)|put user as group member|
