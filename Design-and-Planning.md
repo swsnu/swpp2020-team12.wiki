@@ -11,7 +11,7 @@ Our service consists of frontend, backend, and some external services. React and
 <img src="https://github.com/creambread-duck/test/blob/main/KakaoTalk_20201030_003501501.png?raw=true">
 
 ## Controller
-<img src="https://github.com/creambread-duck/test/blob/main/controller.png?raw=true">
+![](https://user-images.githubusercontent.com/57564205/97662013-45f6b480-1ab9-11eb-8e13-759e8cf4b9b4.png)
 
 ## View
 <img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
