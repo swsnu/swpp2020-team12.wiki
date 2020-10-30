@@ -102,6 +102,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 |GroupReducer|myGroupList|
 ||SearchGroupList|
 ||specificGroupInfo|
+||unenrolledGroupInfo|
 |StudyReducer|myStudyInfo|
 ||ChatList|
 ||GroupsStudyInfo|
