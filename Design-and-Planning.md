@@ -126,7 +126,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 ||startStudy(subject, group_id)|start the studying with the chosen subject and group.|
 ||endstudy(group_id)|end the current studying|
 ||changeSubject(subject, group_id)|end the current studying and restart new studying with new subject|
-|Group|getGroups(user_id)|get user’s groups|
+|Group|getGroups()|get user’s groups|
 ||SearchGroups(group_name)|search groups by group name|
 ||getGroup(group_id)|get selected group|
 ||getUnenrolledGroup(group_id)|get selected unenrolled group|
@@ -160,7 +160,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 ||/user/signout|logout|x|x|x|
 ||/user/signup|x|create new user|x|x|
 ||/user/info|get user information|x|change password and shortmessage|x|
-|Group|/group/:user_id/|get user’s group list|create group|x|x|
+|Group|/group/|get user’s group list|create group|x|x|
 ||/group/:group_id|get specific group|x|join group|delete group|
 ||/group/search/?groupname=input|search group by its name|x|x|x|
 |Subject|/subject|get user’s subjects|create new subject|x|x|
