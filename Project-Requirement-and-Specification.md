@@ -237,5 +237,4 @@ Rev. 1.3 2020-10-29 - one user dropped class.
 
 
 ### the user Interface Requirements
-![](https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true)
-
+<img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
