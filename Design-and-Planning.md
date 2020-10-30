@@ -93,6 +93,7 @@ The user action for each page is descripted as below.
 <img src="https://github.com/creambread-duck/test/blob/main/component_relation.png?raw=true">
 The arrows show redirection. They start from the button, and direct to the page.
 
+## Services
 
 ### State
 |<center>Reducer</center>|<center>State</center>|
