@@ -1,5 +1,6 @@
 # Document revision history
 
+
 Rev. 1.0 2020-10-30 - initial version
 
 # System Architecture
@@ -10,8 +11,11 @@ Our service consists of frontend, backend, and some external services. React and
 ## Models
 <img src="https://github.com/creambread-duck/test/blob/main/KakaoTalk_20201030_003501501.png?raw=true">
 
+This figure shows the model Entity-Relationship Diagram.  
+Each table represents for entity set, and numbers next to the line represents relationship. (ManytoMany, OneetoMany, OnetoOne).  
+
 ## Controller
-![](https://user-images.githubusercontent.com/57564205/97662013-45f6b480-1ab9-11eb-8e13-759e8cf4b9b4.png)
+![](https://user-images.githubusercontent.com/57564205/97662128-89e9b980-1ab9-11eb-95a5-87b27eabb630.png)
 
 ## View
 <img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
@@ -20,11 +24,14 @@ Our service consists of frontend, backend, and some external services. React and
 ## Frontend
 ### Components
 <img src="https://github.com/creambread-duck/test/blob/main/components.png?raw=true">
+  
+The user action for each page is descripted as below.  
 
 - Sign in page(/signin)
   - Sign in
   - If the user clicks ‘Sign In’ button with correct ID and PW, redirect to the ‘/’ page
   - If the user clicks ‘Sign up’ button, redirect to the ‘/signup’ page
+
 - Sign up page(/signup)
   - Sign up a new user
   - Get ‘ID’, ‘Name’,  ‘Password’, ‘Status Message’ as user inputs
@@ -47,13 +54,11 @@ Our service consists of frontend, backend, and some external services. React and
   - If the user clicks ‘Password Change’ button, ‘Password change’ pop-up is shown. The user may fill the new password form and clicks ‘Confirm’ button to change password.
   - If the user clicks ‘Change’ button, ‘Short message change’ pop-up is shown. The user may fill the New message input and click ‘‘Confirm’ button to change status message.
 
-
 - Group(/group/)
   - Shows a subscribed groups list and search new group. 
   - If the user clicks the 'Create Group’ button, show a pop-up with the new group form. The user may create a new group by filling the group name and group description and click ‘Confirm’ button. If the user wants it to be a private group, fill password input during creation. The user may quit the pop-up without forming.
   - If the user clicks ‘Group name’ of the subscribed group, show a pop-up window with the group's info. The user can see the group's name, group’s description, and group members’ name, study time and short message. The user may leave the group by clicking ‘Delete’ button. The user also can start study with groups by click ‘study with me’ button. The user can quit the pop-up window by clicking ‘ok’ button.
   - If the user writes the group’s name to search for, then clicks ‘Search’ button, shows the list of groups that contain search terms in their name. If the user clicks the group name of searched result, he is redirected to the group info page.  
-
 
 - Group info (/group/:group_id) 
   - Shows group’s information including group’s name, description, the number of members  and average of study times and concentration gauge of the members. 
@@ -63,7 +68,6 @@ Our service consists of frontend, backend, and some external services. React and
   - Shows a list of user’s subjects.
   - If the user clicks the 'Create Subject’ button, show a pop-up with the new subject form. The user may create a new subject by filling the subject name, time, description and click ‘Confirm’ button. 
   - If the user clicks ‘subject name’ show a pop-up window with the subject's info.
-
 
 - Statistics & analysis (/statistics_analysis)
   - Shows daily and weekly analysis and a calendar which shows data for each day
@@ -87,6 +91,8 @@ Our service consists of frontend, backend, and some external services. React and
 
 ### Components Relation
 <img src="https://github.com/creambread-duck/test/blob/main/component_relation.png?raw=true">
+The arrows show redirection. They start from the button, and direct to the page.
+
 
 ### State
 |<center>Reducer</center>|<center>State</center>|
@@ -189,10 +195,10 @@ Our service consists of frontend, backend, and some external services. React and
 ||search & join group|3|2|2|한준혁  김종호  김진환||
 ||add group|1|1|2|한준혁  김종호  김진환||
 ||delete group|2|1|2|한준혁  김종호  김진환||
-|Analysis|daily analysis|3|2|4|김진환|srot data|
-||weekly analysis|3|2|4|김진환|srot data|
+|Analysis|daily analysis|3|2|4|김진환|sort data|
+||weekly analysis|3|2|4|김진환|sort data|
 ||daily stat|4|3|4|한준혁  김진환||
-|Ranking|show rank|3|2|4|김진환|srot data|
+|Ranking|show rank|3|2|4|김진환|sort data|
 |subject|show subjects and timetable|2|2|3|한준혁  김종호||
 ||add subject|1|1|3|김종호||
 ||delete and edit subject|1|1|3|김종호||
