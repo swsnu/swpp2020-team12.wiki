@@ -4,9 +4,9 @@
 ## Caffeine Camera: 김종호, 김진환, 한준혁
 ### Document revision history
 
-Rev. 1.0 2020-10-15 - initial version
-Rev. 1.1 2020-10-24 - integrate study alone mode
-Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking
+Rev. 1.0 2020-10-15 - initial version. 
+Rev. 1.1 2020-10-24 - integrate study alone mode. 
+Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking. 
 Rev. 1.3 2020-10-29 - one user dropped class.
 
 
