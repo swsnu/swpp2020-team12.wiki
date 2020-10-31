@@ -23,7 +23,7 @@ Each table represents for entity set, and numbers next to the line represents re
 # Design Details
 ## Frontend
 ### Components
-![](https://user-images.githubusercontent.com/57564205/97774676-436d8b00-1b9d-11eb-98b4-757d64b9513c.png)
+![](https://github.com/junhyekh/test/blob/main/ERdiagram-frontend_components%20(1).png)
 
 Yellow and orange mean list component, respectively.
 
