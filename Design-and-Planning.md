@@ -24,7 +24,9 @@ Each table represents for entity set, and numbers next to the line represents re
 ## Frontend
 ### Components
 <img src=https://github.com/junhyekh/test/blob/main/ERdiagram-frontend_components%20(1).png>
-Yellow and orange mean each list. 
+
+Yellow and orange mean list component, respectively.
+
 The user action for each page is descripted as below.  
 
 - Sign in page(/signin)
