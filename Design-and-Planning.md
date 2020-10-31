@@ -23,7 +23,7 @@ Each table represents for entity set, and numbers next to the line represents re
 # Design Details
 ## Frontend
 ### Components
-<img src="https://github.com/creambread-duck/test/blob/main/components.png?raw=true">
+<img src=https://github.com/junhyekh/test/blob/main/ERdiagram-frontend_components%20(1).png>
   
 The user action for each page is descripted as below.  
 
