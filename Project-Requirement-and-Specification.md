@@ -8,6 +8,7 @@ Rev. 1.0 2020-10-15 - initial version.
 Rev. 1.1 2020-10-24 - integrate study alone mode.  
 Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking.   
 Rev. 1.3 2020-10-29 - one user dropped class.  
+Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.  
 
 
 
@@ -61,7 +62,7 @@ Rev. 1.3 2020-10-29 - one user dropped class.
 * Precondition: The user has a group joined in and has a webcam. 
 * Trigger: The user clicks the ‘Study’ button in the homepage or group page. 
 * Scenario: 
-  1. The user selects which group to study with. __If the user selects the group that has only one member-user himlself- user can study alone. Revised 1.1.__
+  1. The user selects which group to study with. __If the user selects the group that has only one member-user himlself- user can study alone. __
   2. The user selects which subject to study.
   3. The user finds they are in the ‘Study’ page.
   4. System determines the user’s concentration by analyzing snapshots and cookies based on three criteria.
