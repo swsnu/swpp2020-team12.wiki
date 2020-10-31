@@ -62,7 +62,7 @@ Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.
 * Precondition: The user has a group joined in and has a webcam. 
 * Trigger: The user clicks the ‘Study’ button in the homepage or group page. 
 * Scenario: 
-  1. The user selects which group to study with. __If the user selects the group that has only one member-user himlself- user can study alone. __
+  1. The user selects which group to study with. **If the user selects the group that has only one member-user himlself- user can study alone. **
   2. The user selects which subject to study.
   3. The user finds they are in the ‘Study’ page.
   4. System determines the user’s concentration by analyzing snapshots and cookies based on three criteria.
@@ -114,7 +114,7 @@ Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.
 * Trigger: The user clicks the ‘Group’ button in the homepage.
 * Scenario:
   1. The user checks the groups they are in.
-  2. The user cans __search and join__ the existing group. If the group is a private group, the user should enter a password. if the group is a public group, the user can just join the group.
+  2. The user cans **search and join** the existing group. If the group is a private group, the user should enter a password. if the group is a public group, the user can just join the group.
   3. The user makes the group by writing the group information.
   4. The user can see the group detail: who’s in the group, each member’s study time, and their status message.
 * Exceptions: 
@@ -125,12 +125,12 @@ Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.
   - Given the user is in the homepage,
     - When the user clicks groups in the homepage,
       - Then the user is redirected to the group page.
-      - Then the user can see each __group’s name and their average study time (only consider members whose study time>0)__
+      - Then the user can see each **group’s name and their average study time (only consider members whose study time>0)**
   - Given the user is in the group page,
     - When the user clicks group name, which they already joined in,
-      - __Then the user can see group info pop-up.__
+      - **Then the user can see group info pop-up.**
       - Then the user can see group members and each member’s study time & status message. 
-      - __Then the user can see group's average study time, the number of members, and announcement.__
+      - **Then the user can see group's average study time, the number of members, and announcement.**
     - When the user clicks the ‘delete’ button at the 'group-info page',
       - Then the user leaves the ‘swpp group’.
     - When the user enters keyword and clicks the ‘search’ button,
@@ -240,5 +240,5 @@ Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.
 
 
 ### the user Interface Requirements
-__this changed__
+**this changed**
 <img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
