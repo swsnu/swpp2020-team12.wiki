@@ -62,7 +62,7 @@ Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.
 * Precondition: The user has a group joined in and has a webcam. 
 * Trigger: The user clicks the ‘Study’ button in the homepage or group page. 
 * Scenario: 
-  1. The user selects which group to study with. ** If the user selects the group that has only one member-user himlself- user can study alone. **
+  1. The user selects which group to study with. **If the user selects the group that has only one member-user himlself- user can study alone.**
   2. The user selects which subject to study.
   3. The user finds they are in the ‘Study’ page.
   4. System determines the user’s concentration by analyzing snapshots and cookies based on three criteria.
