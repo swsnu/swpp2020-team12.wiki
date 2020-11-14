@@ -9,8 +9,7 @@ Our service consists of frontend, backend, and some external services. React and
 
 
 ## Models
-<img src="https://github.com/creambread-duck/test/blob/main/KakaoTalk_20201030_003501501.png?raw=true">
-
+![](https://user-images.githubusercontent.com/57564205/99141384-43d24f80-268e-11eb-8acf-c1a4c7a014fb.png)
 This figure shows the model Entity-Relationship Diagram.  
 Each table represents for entity set, and numbers next to the line represents relationship. (ManytoMany, OneetoMany, OnetoOne).  
 
