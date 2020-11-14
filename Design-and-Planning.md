@@ -2,6 +2,7 @@
 
 
 Rev. 1.0 2020-10-30 - initial version
+Rev. 1.1 2020-11-14 - ER diagram: 'subject' 'time' field to 'days'
 
 # System Architecture
 <img src="https://github.com/creambread-duck/test/blob/main/%EC%BA%A1%EC%B2%98.PNG?raw=true">
