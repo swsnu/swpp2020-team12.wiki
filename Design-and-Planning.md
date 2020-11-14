@@ -1,5 +1,6 @@
 # Document revision history
 Rev. 1.0 2020-10-30 - initial version
+
 Rev. 1.1 2020-11-14 - ER diagram: 'subject' 'time' field to 'days'
 
 # System Architecture
