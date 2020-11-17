@@ -9,7 +9,8 @@ Our service consists of frontend, backend, and some external services. React and
 
 
 ## Models
-![](https://user-images.githubusercontent.com/57564205/99141384-43d24f80-268e-11eb-8acf-c1a4c7a014fb.png)
+![](https://user-images.githubusercontent.com/57564205/99384307-90c65800-2912-11eb-9956-6371e4526add.png)
+
 This figure shows the model Entity-Relationship Diagram.  
 Each table represents for entity set, and numbers next to the line represents relationship. (ManytoMany, OneetoMany, OnetoOne).  
 
