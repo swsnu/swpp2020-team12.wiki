@@ -9,7 +9,7 @@ Rev. 1.1 2020-10-24 - integrate study alone mode.
 Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking.   
 Rev. 1.3 2020-10-29 - one user dropped class.  
 Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.  
-
+Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page
 
 
 ### Project Abstract
@@ -195,7 +195,7 @@ Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.
 * Preconditions : the user must be a registered user and logged in.
 * Triggers: the user clicks the 'Ranking' button in the menu bar.
 * Scenarios: 
-  1. The page shows three categories: [All], [Group], [Hall of Fame], sorted by studying time in descending order.
+  1. The page shows two categories: [All], [Group], sorted by studying time in descending order.
   2. [All] shows all the user's study time ranking,
   3. [Group] shows ranking inside a specific group (which you can select)
 * Exceptions: the user has no group entered in.
