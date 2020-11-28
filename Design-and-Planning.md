@@ -1,7 +1,10 @@
 # Document revision history
-Rev. 1.0 2020-10-30 - initial version
+Rev. 1.0 2020-10-30 - initial version  
 
-Rev. 1.1 2020-11-14 - ER diagram: 'subject' 'time' field to 'days'
+Rev. 1.1 2020-11-14 - ER diagram: 'subject' 'time' field to 'days'  
+
+Rev. 1.2 2020-11-28 - Rank page: get monthly -> total rank. API and reducers changed accordingly  
+
 
 # System Architecture
 <img src="https://github.com/creambread-duck/test/blob/main/%EC%BA%A1%EC%B2%98.PNG?raw=true">
@@ -89,7 +92,7 @@ The user action for each page is descripted as below.
 - Ranking (/ranking)
   - Shows total and group ranking between users
   - If user clicks ‘select another group’, show a pop-up window with group lists that user joined
-  - If the user clicks ‘Monthly’ of ‘Daily’, show ranking of users by monthly/daily study times.
+  - If the user clicks ‘Monthly’ of ‘Daily’, show ranking of users by __total__(revised 1.2)/daily study times.
 
 ### Components Relation
 <img src="https://github.com/creambread-duck/test/blob/main/component_relation.png?raw=true">
@@ -109,10 +112,10 @@ The arrows show redirection. They start from the button, and direct to the page.
 ||ChatList|
 ||GroupsStudyInfo|
 |SubjectReducer|mySubjectList|
-|RankReducer|dailyGroupTopTenList|
-||dailyWholeTopTenList|
-||monthlyGroupTopTenList|
-||monthlyWholeTopTenList|
+|RankReducer|groupRank|
+||myGroupRank|
+||userRank|
+||myUserRank|
 |StaticsReducer|monthlyMydata|
 ||weeklyMydata|
 ||dailyDetaileddata|
@@ -135,7 +138,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 ||addGroup(data)|post new group|
 ||deleteGroup(group_id)|delete selected user’s group|
 ||joinGroup(group_id)|put user as group member|
-|Subject|getSubjects(user_id)|get user’s subjects|
+|Subject|getSubjects()|get user’s subjects|
 ||getSubject(subject_id)|get user’s selected subject|
 ||addSubject(data)|post new subject|
 ||editSubject(subject_id)|put user’s selected subject|
@@ -145,10 +148,10 @@ The arrows show redirection. They start from the button, and direct to the page.
 ||loginstatus()|get the login status of the user|
 ||changePassword(password)|change password of the user|
 ||changeMessage(message)|change short message of the user|
-|Ranking|getDailyGroupTopTenList(group_id)|get the daily top-ten list of the group|
-||getDailyWholeTopTenList()|get the daily top-ten list of the whole users|
-||getMonthlyGroupTopTenList|get the monthly top-ten list of the group|
-||getMonthlyWholeTopTenList()|get the monthly top-ten list of the whole users|
+|Ranking|groupDayRank(group_id)|get the daily rank list of the group|
+||userDayRank()|get the daily rank list of the whole users|
+||groupTotalRank()|get the total rank list of the group|
+||userTotalRank()|get the total rank list of the whole users|
 |Statistics and Analysis|getMonthlydata(year, month)|get the monthly study data of the user|
 ||getWeeklydata(date)|get all study data of the user from a week before a specific day to a specific day|
 ||getDailySubject(date)|get the user’s daily study for each subject|
@@ -170,10 +173,8 @@ The arrows show redirection. They start from the button, and direct to the page.
 |Study|/study/status|get active study|start study change subject|stop study|x|
 ||/study/infer|x|infer concentration with image|x|x|
 ||/study/:study_room_id|get study info of members|x|x|x|
-|Ranking|/ranking/:day|get the daily top ten’s and the user’s data|x|x|x|
-||/ranking/:month|get the monthly top ten and the user’s data|x|x|x|
-||/ranking/:group_id/:day|get specific group’s daily data|x|x|x|
-||/ranking/:group_id/:month|get specific group’s monthly data|x|x|x|
+|Ranking|/ranking/user/|get the daily rank of all users|get the total rank of all users|x|x|
+||/ranking/group/:group_id/|get specific group’s daily rank|get specific group’s total rank|x|x|
 |Statistic|/statistic/:year/:month|get the user’s monthly data|x|x|x|
 ||/statistic/:date|get the user’s weekly total data|x|x|x|
 ||/statistic/:date/subjects|get the user’s daily study for each subject|x|x|x|
