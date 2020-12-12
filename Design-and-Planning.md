@@ -5,7 +5,7 @@ Rev. 1.1 2020-11-14 - ER diagram: 'subject' 'time' field to 'days'
 
 Rev. 1.2 2020-11-28 - Rank page: get monthly -> total rank. API and reducers changed accordingly   
 
-Rev. 1.3 2020-11-28 - add getlogin in controller, delete mypage, change ER-diagram of study room.  
+Rev. 1.3 2020-11-28 - add getlogin in controller, delete mypage, change ER-diagram of study room. add getlogin to user reducer
 
 # System Architecture
 <img src="https://github.com/creambread-duck/test/blob/main/%EC%BA%A1%EC%B2%98.PNG?raw=true">
@@ -146,7 +146,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 ||deleteSubject(subject_id)|delete user’s selected subject|
 |User|signin(data)|send ID/Password to sign in|
 ||signout()|sign out the current user|
-||__getLogin()))|get the login status of the user|
+||__getLogin()__|get the login status of the user|
 |Ranking|groupDayRank(group_id)|get the daily rank list of the group|
 ||userDayRank()|get the daily rank list of the whole users|
 ||groupTotalRank()|get the total rank list of the group|
