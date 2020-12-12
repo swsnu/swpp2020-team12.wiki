@@ -146,9 +146,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 ||deleteSubject(subject_id)|delete user’s selected subject|
 |User|signin(data)|send ID/Password to sign in|
 ||signout()|sign out the current user|
-||loginstatus()|get the login status of the user|
-||changePassword(password)|change password of the user|
-||changeMessage(message)|change short message of the user|
+||__getLogin()))|get the login status of the user|
 |Ranking|groupDayRank(group_id)|get the daily rank list of the group|
 ||userDayRank()|get the daily rank list of the whole users|
 ||groupTotalRank()|get the total rank list of the group|
@@ -165,7 +163,7 @@ The arrows show redirection. They start from the button, and direct to the page.
 |User|/user/signin|x|login|x|x|
 ||/user/signout|logout|x|x|x|
 ||/user/signup|x|create new user|x|x|
-||/user/info|get user information|x|change password and shortmessage|x|
+||/user/|get user information|x|x|x|
 |Group|/group/|get user’s group list|create group|x|x|
 ||/group/:group_id|get specific group|x|join group|delete group|
 ||/group/search/?groupname=input|search group by its name|x|x|x|
