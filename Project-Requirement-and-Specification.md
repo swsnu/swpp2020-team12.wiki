@@ -10,7 +10,7 @@ Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking.
 Rev. 1.3 2020-10-29 - one user dropped class.  
 Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.  
 Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page
-Rev. 1.6 2020-12-12 - rename 'timetable' to 'subject'
+Rev. 1.6 2020-12-12 - rename 'timetable' to 'subject', removed 'mypage' page.
 
 
 
@@ -146,27 +146,6 @@ Rev. 1.6 2020-12-12 - rename 'timetable' to 'subject'
     - When the user clicks the ‘confirm’ button,
       - Then a new group is added to the group page.
     
-##### My Page
-* Actors: Users who want to change their personal information
-* Precondition: The user is logged in.
-* Trigger: The user clicks the ‘My Page’ button at homepage.
-* Scenario:
-  1. The user checks one’s information, including ID, name, status message.
-  2. The user can change one’s password and status message.
-* Exception: Password should not be null.
-* Acceptance test
-  - Given the user is in the homepage,
-    - When the user clicks the ‘My Page’ button,
-      - Then the user is redirected to mypage.
-      - Then the user can see his ID, name, and status message.
-  - Given the user is in mypage,
-    - When the user edits short message and clicks the ‘status-message-change’ button,
-      - Then the status message is edited.
-    - When the user clicks the ‘password-change’ button,
-      - Then the change-password-pop-up is shown.
-  - Given the user is at change-password-pop-up,
-    - When the user enters new password and clicks confirm,
-      - Then the user’s password is changed.
 
 ##### Statistics and Analysis 📊 (sprint4)
 * Actors: the users who want to analysis their study patterns
@@ -224,17 +203,11 @@ Rev. 1.6 2020-12-12 - rename 'timetable' to 'subject'
       - Then the user is redirected to the __subject__ page.
       - Then the user can see the list of subjects.
   - Given the user is in the timetable,
-    - When the user clicks the subject in the time table,
+    - When the user clicks the subject,
       - Then edit/delete pop-up is shown.
-    - When the user clicks the ‘add timetable’ button,
-      - Then add timetable pop-up is shown.
     - When the user clicks the ‘add subject’ button,
       - Then add subject pop-up is shown.
-    - When the user clicks the ‘delete subject’ button at ex) swpp,
-      - Then the subject ‘swpp’ is deleted.
-    - When the user clicks the ‘edit subject’ button at ex) swpp,
-      - Then the subject ‘swpp’-edit pop-up is shown.
-
+    __(erased)__
 
 
 
