@@ -19,8 +19,7 @@ This figure shows the model Entity-Relationship Diagram.
 Each table represents for entity set, and numbers next to the line represents relationship. (ManytoMany, OneetoMany, OnetoOne).  
 
 ## Controller
-![](https://user-images.githubusercontent.com/57564205/97662128-89e9b980-1ab9-11eb-95a5-87b27eabb630.png)
-
+![](https://user-images.githubusercontent.com/57564205/101977063-3c529600-3c8e-11eb-9fe6-6d30fdb7a555.png)
 ## View
 <img src="https://github.com/creambread-duck/test/blob/main/draft_3-1.png?raw=true">
 
