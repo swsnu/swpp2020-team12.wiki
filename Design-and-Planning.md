@@ -12,7 +12,7 @@ Our service consists of frontend, backend, and some external services. React and
 
 
 ## Models
-![](https://user-images.githubusercontent.com/57564205/99384307-90c65800-2912-11eb-9956-6371e4526add.png)
+![](https://user-images.githubusercontent.com/57564205/101976781-fd234580-3c8b-11eb-8a40-74cadcf56f47.png)
 
 This figure shows the model Entity-Relationship Diagram.  
 Each table represents for entity set, and numbers next to the line represents relationship. (ManytoMany, OneetoMany, OnetoOne).  
@@ -26,7 +26,7 @@ Each table represents for entity set, and numbers next to the line represents re
 # Design Details
 ## Frontend
 ### Components
-![](https://github.com/junhyekh/test/blob/main/ERdiagram-frontend_components%20(1).png)
+![](https://user-images.githubusercontent.com/57564205/101976805-4c697600-3c8c-11eb-9f6c-30f6f045911e.jpg)
 
 Yellow and orange mean list component, respectively.
 
@@ -95,7 +95,7 @@ The user action for each page is descripted as below.
   - If the user clicks ‘Monthly’ of ‘Daily’, show ranking of users by __total__(revised 1.2)/daily study times.
 
 ### Components Relation
-<img src="https://github.com/creambread-duck/test/blob/main/component_relation.png?raw=true">
+![](https://user-images.githubusercontent.com/57564205/101976836-96525c00-3c8c-11eb-854f-7ab61e073185.png)
 The arrows show redirection. They start from the button, and direct to the page.
 
 ## Services
