@@ -10,6 +10,8 @@ Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking.
 Rev. 1.3 2020-10-29 - one user dropped class.  
 Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.  
 Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page
+Rev. 1.6 2020-12-12 - rename 'timetable' to 'subject'
+
 
 
 ### Project Abstract
@@ -73,8 +75,7 @@ Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page
   6. The user clicks the checkbox next to the subject when he/she wants to study the other subject.
   7. The user can monitor his/her concentration gauge by bar and study time.
   8. The user can see other member’s webcam & status (study time, distracted time) & their concentration gauge, which is synchronously ordered by study time.
-  9. The user can send chat messages to others.
-  10. When the user clicks the 'stop’ button, he/she is redirected to the statistics and analysis page.
+  __9.__ When the user clicks the 'stop’ button, he/she is redirected to the statistics and analysis page.
 
 * Acceptance test: 
    - Given the user is logged in,  
@@ -208,10 +209,10 @@ Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page
     - when the users clicks the ‘select-another-group’ button,
       - Then the users can see another joined-group’s rank.
 
-##### Timetable (sprint2)
+##### Subject (sprint2)
 * Actors : Every user
 * Preconditions : the user must be a registered user and logged in.
-* Triggers: the user clicks 'Timetable' button in the menu bar.  
+* Triggers: the user clicks __'Subject'__ button in the menu bar.  
 * Scenarios: 
   1. The page shows the schedule in the timetable. 
   2. the user can add new schedules. 
@@ -219,9 +220,9 @@ Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page
 * Exceptions: the user has no schedule.  
 * Acceptance tests: 
   - Given the user is in homepage,
-    - When the user clicks Timetable in the menu bar,
-      - Then the user is redirected to the timetable page.
-      - Then the user can see the timetable and list of subjects.
+    - When the user clicks __Subject__ in the menu bar,
+      - Then the user is redirected to the __subject__ page.
+      - Then the user can see the list of subjects.
   - Given the user is in the timetable,
     - When the user clicks the subject in the time table,
       - Then edit/delete pop-up is shown.
