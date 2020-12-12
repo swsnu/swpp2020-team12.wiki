@@ -9,7 +9,7 @@ Rev. 1.1 2020-10-24 - integrate study alone mode.
 Rev. 1.2 2020-10-29 - update UI, delete #1 user on ranking.   
 Rev. 1.3 2020-10-29 - one user dropped class.  
 Rev. 1.4 2020-10-30 - edit feature 'group' scenario and acceptance test.  
-Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page
+Rev. 1.5 2020-11-17 - removed 'hall of fame' in ranking page.  
 Rev. 1.6 2020-12-12 - rename 'timetable' to 'subject', removed 'mypage' page.
 
 
