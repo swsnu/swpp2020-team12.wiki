@@ -3,8 +3,9 @@ Rev. 1.0 2020-10-30 - initial version
 
 Rev. 1.1 2020-11-14 - ER diagram: 'subject' 'time' field to 'days'  
 
-Rev. 1.2 2020-11-28 - Rank page: get monthly -> total rank. API and reducers changed accordingly  
+Rev. 1.2 2020-11-28 - Rank page: get monthly -> total rank. API and reducers changed accordingly   
 
+Rev. 1.3 2020-11-28 - add getlogin in controller, delete mypage, change ER-diagram of study room.  
 
 # System Architecture
 <img src="https://github.com/creambread-duck/test/blob/main/%EC%BA%A1%EC%B2%98.PNG?raw=true">
